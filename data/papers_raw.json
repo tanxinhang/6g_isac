@@ -1,5 +1,453 @@
 [
   {
+    "arxiv_id": "2612.07912",
+    "title": "Movable Antenna-Enabled Multistatic ISAC under Sensing-Directed Jamming",
+    "authors": [
+      "Aya El Bokhary",
+      "Ali Amhaz",
+      "Sanaa Sharafeddine",
+      "Chadi Assi"
+    ],
+    "abstract": "Integrated sensing and communication (ISAC) has emerged as a key enabling technology for future 6G networks. However, despite significant progress in ISAC system design, the robustness of the sensing function under malicious interference remains largely unexplored. This paper proposes a jamming-aware multistatic ISAC framework equipped with movable antennas (MAs) to enhance sensing performance under sensing-directed jamming attacks. A multi-antenna transmitting base station, equipped with MAs, simultaneously serves communication users and probes a sensing target, while multiple spatially distributed receiver base stations (Rx-BSs), also equipped with MAs, collect the reflected echoes for centralized fusion. To this end, we formulate an optimization problem that maximizes the fused echo signal-to-interference-plus-noise ratio (SINR) subject to transmit power and user quality-of-service constraints. To solve the resulting high-dimensional non-convex optimization problem, a gradient-based meta-learning (GML) framework is proposed to jointly optimize the beamforming vectors and antenna positions. Simulation results demonstrate that the proposed MA-enabled architecture can more than double the echo SINR (up to $2.23\\times$) compared with conventional fixed-position antenna (FPA) architectures, while remaining robust to sensing-directed jamming and retaining up to 99\\% of its no-jamming performance under severe interference conditions. Moreover, the proposed GML approach achieves close-to-optimal sensing performance (up to 91.5\\% of the optimal) while reducing the optimization runtime by up to $7\\times$. The proposed MA-enabled framework is further benchmarked against conventional FPA architectures, confirming the benefits of antenna mobility in improving sensing performance and mitigating jamming interference. These results demonstrate the potential of the model and solution approach.",
+    "published_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07912v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.07672",
+    "title": "ISAC for AI: Sensing Scheduling for Training-Efficient Data Distributions in Federated Learning",
+    "authors": [
+      "Lai Jiang",
+      "Kaitao Meng",
+      "Christos Masouros"
+    ],
+    "abstract": "In this paper, we study a scenario where devices acquire their local training data by sensing the targets in heterogeneous environments and upload model updates over wireless channels. We propose a heterogeneity-aware scheduling policy (HASP) for federated learning (FL) in integrated sensing and communication (ISAC) systems. Prior studies on ISAC-enabled FL have primarily focused on the volume or quality of the sensed data. However, the class composition of the sensed data itself will shape each device's local label distribution, which will impact the learning efficiency. We exploit this connection to actively control the label heterogeneity across devices through sensing scheduling and resource allocation. To capture the effect of the sensing schedule on learning, we quantify the label-distribution deviation of each device by the earth mover's distance (EMD) between its local label distribution and the class-balanced reference. On this basis, we derive a convergence bound of the ISAC-enabled FL framework. The bound depends explicitly on the data-weighted EMD across devices and the volume of sensed data, both of which are direct functions of the sensing schedule in each round. Through this we establish an explicit and tractable relationship between the sensing schedule and the convergence of FL. We then formulate a joint optimization problem for the sensing schedule, beamforming, and bandwidth allocation under the physical-layer constraints, and solve it using a penalty-based successive convex approximation (SCA) algorithm combined with Dinkelbach's method. Numerical results on the FMNIST and CIFAR-10 datasets show that HASP steers the sensed data towards a balanced label composition. Compared with the baselines that maximize the data volume or prioritize communication performance, HASP achieves up to $6\\%$ higher test accuracy and converges up to $40\\%$ faster.",
+    "published_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07672v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.07581",
+    "title": "SSB-Echo Sensing for Temporal Beam Prediction Toward 6G ISAC",
+    "authors": [
+      "Abdulkadir Kose"
+    ],
+    "abstract": "In this letter, a sensing-assisted temporal beam prediction scheme is proposed for vehicles in integrated sensing and communication (ISAC). The gNB exploits the monostatic echo of its 5G NR synchronization signal block (SSB) beam sweep to sense the vehicle without additional resources. We first develop a Kalman filter that converts echo detections into beam probabilities. We then design a neural network that fuses them with the received power history. Simulations with the 3GPP Release-19 ISAC channel show that the proposed scheme approaches perfect position knowledge in line of sight (LOS) at high speed and remains robust under mixed LOS/non-LOS conditions.",
+    "published_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP",
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07581v1",
+    "comment": "5 pages, 4 figures. This work has been submitted to the IEEE for possible publication"
+  },
+  {
+    "arxiv_id": "2612.07030",
+    "title": "Reference-based Synchronization in Bistatic ISAC: Field Trials and Analysis for GNSS and PTP",
+    "authors": [
+      "Lucas Giroto",
+      "Artjom Grudnitsky",
+      "Marcus Henninger",
+      "Enrique T. R. Pinto",
+      "Tomasz Sztuka",
+      "Victoria Palhares",
+      "Junqing Guan",
+      "Silvio Mandelli"
+    ],
+    "abstract": "Bistatic integrated sensing and communication (ISAC) in cellular networks can support the protection of critical infrastructure, e.g., by detecting unauthorized drones. Unlike monostatic sensing, it requires no full-duplex operation, but stable synchronization between base stations, which reference-based synchronization provides at the hardware level. This article analyzes reference-based synchronization in field trials with commercial base station hardware and clocks disciplined by the global navigation satellite system (GNSS) or the precision time protocol (PTP). The evaluation covers the inter- and intra-frame accuracy and stability of the bistatic range, Doppler shift, and phase of the line-of-sight path. The frequency synchronization achieves sub-Hz accuracy for all pairs. With PTP sources or properly placed GNSS receivers, the bistatic range biases are stable and correctable, and the range variation remains below 10 m for at least 3.5 h. The phase drifts by one carrier cycle within about 0.6 s for all pairs, which coherent processing of multiple frames should account for to mitigate performance losses.",
+    "published_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.07030v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.05135",
+    "title": "Complementary-Set Peak-Sidelobe Waveform Design for Multiuser MIMO-ISAC",
+    "authors": [
+      "Matin Motavali-Bashi",
+      "Omid Rezaei",
+      "Mohammad Mahdi Naghsh",
+      "Seyed Mohammad Karbasi"
+    ],
+    "abstract": "This paper investigates peak sidelobe level (PSL) minimization for multiuser multiple-input multiple-output (MIMO) integrated sensing and communication (ISAC) systems using complementary sets of sequences (CSS). A set of constant-modulus MIMO waveforms is jointly designed for radar sensing and downlink data transmission. Specifically, the radar criterion combines the aperiodic correlation functions across consecutive pulses to exploit complementary sidelobe cancellation while accounting for both auto- and cross-correlations among the transmitted waveforms. Meanwhile, symbol-level constructive interference (CI) is incorporated to satisfy the communication requirements of multiple users. These requirements are jointly captured in a nonconvex waveform-design problem, which is addressed using an $\\ell_p$-norm approximation of the complementary PSL, a squared-hinge penalty for CI constraint violations, and a majorization-minimization (MM) algorithm with closed-form updates of the unimodular waveform elements. Numerical results demonstrate substantial PSL reduction through complementary sidelobe cancellation and characterize the trade-off between radar sidelobe suppression and communication reliability.",
+    "published_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05135v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.05110",
+    "title": "A Survey on Optical Wireless Integrated Sensing and Communication",
+    "authors": [
+      "Chen Chen",
+      "Yungui Nie",
+      "Tiantian Chu",
+      "Zuzheng Wang",
+      "Zhihong Zeng",
+      "Dengke Wang",
+      "Fengli Yang",
+      "Jia Ye",
+      "Harald Haas"
+    ],
+    "abstract": "The growing demand for high-speed wireless connectivity and accurate sensing has motivated the integration of communication and sensing in optical wireless systems. Optical wireless integrated sensing and communication (OW-ISAC) combines information transmission with spatial and environmental sensing through shared optical signals, transceiver hardware and transmission resources. This survey provides a comprehensive review of OW-ISAC systems, covering their architectures, key technologies and emerging future directions. We first introduce the general system architecture and distinguish directive and reflective OW-ISAC systems according to the optical propagation paths used to obtain sensing information. For both systems, we systematically examine channel modeling, waveform design, and sensing algorithms, highlighting how propagation characteristics, device constraints, and receiver configurations shape communication-sensing performance tradeoffs. We then review communication-sensing multiplexing in directive systems, bidirectional transmission in reflective systems, and multiple-access schemes for both architectures, clarifying their resource-sharing mechanisms and signal separation requirements. The review further covers cooperative OW-ISAC, reconfigurable intelligent surface (RIS)-aided OW-ISAC, and power transfer OW-ISAC systems, emphasizing information exchange, optical path control, and the coordination of communication, sensing and energy harvesting. Finally, we discuss challenges and future directions concerning mobility, networking, underwater and air-water scenarios, intelligence and security, providing guidance for the design and evaluation of reliable OW-ISAC systems.",
+    "published_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.05110v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.04901",
+    "title": "WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model",
+    "authors": [
+      "Xuanyu Liu",
+      "Xiang Cheng"
+    ],
+    "abstract": "Next-generation wireless networks and embodied intelligent systems increasingly demand deeply integrated sensing and communication to form a unified understanding of the physical world, anticipate its evolution, and support more informed planning and action. However, existing sensing--communication approaches mainly target task-specific fusion or generalizable representation learning, while prevailing world models remain largely vision-centric, overlooking wireless observations and channel dynamics. To bridge this gap, we propose WiFo-MiWorld, a multimodal sensing--communication world model that integrates wireless foundation model priors with a pre-trained dynamics backbone in a shared predictive state space. WiFo-MiWorld first learns predictive multimodal representations through spatiotemporal masked reconstruction and cross-modal alignment, and then adapts the dynamics backbone via parameter-efficient low-rank updates. It learns a predictive world state that supports RGB generation, wireless channel evolution modeling, and embodied trajectory planning. Experiments demonstrate improved multi-task prediction, cross-modal complementarity, few-shot generalization, and transfer across dynamics backbones with favorable computational efficiency.",
+    "published_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04901v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.04038",
+    "title": "On Multi-Band Fusion Strategies for Extended Target Sensing in ISAC",
+    "authors": [
+      "Lorenzo Bezzetto",
+      "Mario H. Castaneda Garcia",
+      "Richard A. Stirling-Gallacher",
+      "Giuseppe Caire"
+    ],
+    "abstract": "Multi-band sensing is a promising approach for integrated sensing and communication (ISAC) systems, as it leverages frequency diversity to improve target reconstruction. However, prior work mainly considers single-point targets with identical interaction points across bands, whereas extended targets - such as vehicles - exhibit frequency-dependent scattering that complicates multi-band fusion. In this paper, we investigate multi-band fusion strategies for extended target sensing in a bistatic MIMO-OFDM ISAC system. We consider a channel model where interaction points on an extended target may differ across frequency bands, using three ground truth models with different levels of cross-band channel consistency. Our sensing procedure combines angular estimation, digital beamforming, and spectral analysis. Two fusion strategies are analyzed: data association, which pairs estimated points across bands and refines their parameter estimates, and feature-level fusion, which merges the per-band estimated point clouds without pairing. Through simulations based on ray-tracing-generated channels, we show that the optimal strategy depends on the target type: data association yields higher accuracy for point-like targets, while feature-level fusion provides a diversity gain in point cloud completeness for extended targets.",
+    "published_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.04038v1",
+    "comment": "6 pages. Presented at IEEE ISAC 2026 Conference in Lisbon 15-18/11/2026"
+  },
+  {
+    "arxiv_id": "2612.03602",
+    "title": "Integrated Sensing and Communication for Connected Autonomous Vehicles: From Theory to Practice",
+    "authors": [
+      "Mohamed Ababsa",
+      "Soheyb Ribouh",
+      "Yassin El Hillali",
+      "Atika Rivenq"
+    ],
+    "abstract": "Building fully autonomous vehicles requires integrating two main systems that have traditionally been designed separately, namely wireless communication and sensing. The Integrated Sensing and Communication (ISAC) paradigm addresses this challenge by enabling both functions to share the spectrum, the waveform, and the hardware of a single system, thereby converting their mutual interference into a cooperative advantage. For Connected Autonomous Vehicles (CAVs), ISAC reduces the redundancy of onboard radio hardware, allocates the spectrum dynamically, and lets each function assist the other, since sensing anticipates beams and blockages while communication signals locate and track road users. Practical deployment, however, remains challenging, as high vehicle mobility induces strong Doppler shifts, monostatic transceivers suffer from Self-Interference, and bistatic and networked sensing require nanosecond-level synchronization. Dense urban scenes further cause frequent blockage, clutter, and ambiguous echo-to-user association, while standardization is still at an early stage, since the Release 20 study is limited to aerial targets. To address these issues, this survey provides an end-to-end treatment of ISAC for CAVs built around a unified communication-centric MIMO-OFDM framework that covers the six sensing modes of 3GPP. On this basis, it translates the vehicular requirements of 3GPP, 5GAA, and ETSI into system parameters, compares learning-based methods for sensing-aided communication and communication-aided sensing by readiness level, and organizes datasets, simulators, testbeds, and field trials into a validation hierarchy, before framing each open challenge with a measurable criterion for success. Whereas existing surveys address ISAC from isolated perspectives, this work provides a unified framework that bridges the gap between laboratory research and real-world CAV deployment.",
+    "published_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.03602v1",
+    "comment": "31 pages, 4 figures, 12 tables"
+  },
+  {
+    "arxiv_id": "2612.03492",
+    "title": "Environment-Aware Near-Field Channel Estimation in XL-MIMO ISAC Systems: Exploiting Channel Knowledge Maps and Wireless Sensing",
+    "authors": [
+      "Yuan Guo",
+      "Siyao Zhang",
+      "Yilong Chen",
+      "Zixiang Ren",
+      "Xianghao Yu",
+      "Derrick Wing Kwan Ng",
+      "Jie Xu"
+    ],
+    "abstract": "This paper proposes an environment-aware downlink channel estimation framework for near-field frequency-division duplex (FDD) integrated sensing and communication (ISAC) systems with extremely large-scale antenna arrays. The framework fuses channel knowledge maps (CKMs) and real-time sensing to reduce pilot training and feedback overhead. We develop a virtual object map (VOM) that stores effective first-hop locations and long-term channel contribution powers for static objects. The base station collects monostatic echoes of its downlink pilots and exploits the VOM to suppress static background echoes. It fuses spatial information extracted from the processed echoes with VOM-derived array responses to form a reduced-dimensional representation of the downlink channel. The instantaneous coefficients are estimated from quantized pilot feedback via weighted regularized least squares, with the stored contribution powers informing the weights for the static components. Sionna RT ray-tracing simulations show that, with the same VOM reused as an extended target moves, the proposed framework achieves lower normalized mean-square error than both VOM-only and Sensing-only schemes. It also approaches the estimation accuracy of an ideal full-dimensional least-squares reference with substantially reduced pilot and feedback overhead.",
+    "published_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.03492v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.03042",
+    "title": "Detection-Driven CSI-AoI Effective Capacity Maximization for ISAC Systems Using FBC",
+    "authors": [
+      "Peina Zhao",
+      "Jingqing Wang",
+      "Wenchi Cheng",
+      "Liping Liang"
+    ],
+    "abstract": "Integrated sensing and communication (ISAC) supports sensing-assisted channel acquisition and data transmission within a unified framework, making it attractive for latency- and reliability-critical services. However, existing ISAC-based quality of service (QoS) frameworks typically characterize sensing or channel-state-information (CSI) quality within individual transmission blocks, without explicitly tracking the cross-block persistence of CSI. In practical systems, unsuccessful target detection can prevent CSI refresh and force subsequent transmissions to rely on outdated channel knowledge, resulting in progressively increasing channel mismatch. To address this challenge, this paper develops a detection-driven CSI age-of-information (CSI-AoI) effective capacity framework under finite blocklength coding (FBC). Specifically, the target detection probability is used to model the CSI update process and derive the CSI-AoI distribution and violation exponent. The CSI-AoI state is then mapped to an AoI-dependent channel mismatch model, which affects the effective signal-to-noise ratio, achievable rate, and FBC decoding error probability. Based on the resulting service process, we derive a rigorous Markovian CSI-AoI effective capacity expression, and then obtain a low-complexity approximation using the steady-state CSI-AoI distribution. The corresponding maximization problem is formulated under detection probability, sensing reliability and power allocation constraints. Numerical results show that target detection reliability, CSI aging, and decoding reliability jointly determine the sustainable service rate in ISAC systems.",
+    "published_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT",
+      "cs.IR"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.03042v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.02889",
+    "title": "Physics-Guided Learning for Structured Clutter Kernel Estimation in Monostatic MIMO-ISAC",
+    "authors": [
+      "Rana Shahzaib Nasir",
+      "Eyerusalem Mamuye Birhan",
+      "Bassant Selim",
+      "Georges Kaddoum",
+      "Wael Jaafar"
+    ],
+    "abstract": "In monostatic multiple-input multiple-output integrated sensing and communication (MIMO-ISAC), altering the transmit covariance changes the received clutter covariance even in a stationary environment. While a waveform-independent clutter kernel enables covariance prediction under new transmit configurations, its high dimensionality complicates estimation from limited observations. For matched N-element uniform linear arrays with uncorrelated far-field scattering, we represent the spatial clutter kernel using 4N-3 real angular moments: 61 parameters instead of a 256 x 256 complex operator for N=16. Under these assumptions, two specially constructed positive-definite transmit covariance probes identify the kernel from exact receive covariances. For finite snapshots, a permutation-invariant network predicts nonnegative angular weights, and a fixed physical decoder reconstructs the kernel. A noise-adaptive nonnegative fit corrects the weights using the measurements. Paired simulations across 15 budgets (2--8 probes, 4--64 snapshots per probe) show that the network-only estimator has lower median kernel normalized mean-square error (NMSE) than all five classical methods at every budget. Hybrid correction reduces pooled kernel NMSE from 0.0263 to 0.0249 and beamforming loss from 0.366 to 0.312 dB, giving the lowest pooled values among seven estimators. Network-only and hybrid values average five per-seed medians. In network-only ablations, removing Toeplitz structure raises median beamforming loss from 0.37 to 10.7 dB; allowing signed weights raises it to 2.1 dB. Under four-scatterer, dominant-scatterer and narrow-sector shifts, correction reduces the original-training network's kernel error by 65--87% at eight probes and 64 snapshots. Angular nonnegative least squares nevertheless retains lower kernel error under all three shifts. Recovery fails at 0 dB scene-power clutter-to-noise ratio.",
+    "published_date": "2026-12-01",
+    "updated_date": "2026-12-01",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02889v1",
+    "comment": "6 pages, 3 figures, 3 tables. Submitted to IEEE ICC 2027"
+  },
+  {
+    "arxiv_id": "2612.02033",
+    "title": "Multimodal ISAC: Principles, Simulation, and Design Lessons",
+    "authors": [
+      "Xingqin Lin"
+    ],
+    "abstract": "Multimodal integrated sensing and communication (ISAC) combines wireless measurements with observations from complementary sensors to inform decisions about the physical world. An additional modality is useful when it resolves relevant uncertainty before an action. Visibility, calibration, and processing delays shape that value. Acquisition, computation, and transport determine its cost. Connecting these factors is essential for systems that must sense, communicate, and act in changing environments. This article develops three tests: resolve ambiguity, arrive in time, and justify cost. An Isaac Sim--Sionna workflow aligns camera and radio observations for consistent comparisons. An unmanned aerial vehicle tracking study examines visibility, delay, calibration, and reporting quality. The results show why tracking gains and radio acquisition savings must be evaluated together with report correctness. Research directions connect these design principles to multimodal ISAC for physical artificial intelligence.",
+    "published_date": "2026-12-01",
+    "updated_date": "2026-12-01",
+    "primary_category": "cs.NI",
+    "categories": [
+      "cs.NI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02033v1",
+    "comment": "7 pages, 5 figures, 1 table"
+  },
+  {
+    "arxiv_id": "2612.01454",
+    "title": "Learned Fusion of Per-Pair RF Images for Object Identification in Non-Coherent ISAC Networks",
+    "authors": [
+      "Amir Rezaei",
+      "Andreas Kortke",
+      "Giuseppe Caire"
+    ],
+    "abstract": "We consider three-dimensional (3-D) semantic ob- ject identification in a wireless network with integrated sensing and communication. The radio units (RUs) sense a field of view with standard orthogonal frequency-division multiplexing frames and one subcarrier set aside for sensing. They share no phase reference, and the coupling between a voxel and a transmit- receive pair depends on the viewing direction and is unknown. We therefore image each pair separately with a standard solver and fuse the per-pair images with a 3-D U-Net. The network outputs, for every voxel, probabilities over the background, the known classes, and an unknown class trained on examples of novel objects. Clustering of the label map gives objects with oriented boxes. At 20 dBm per RU, the learned fusion finds 95% of the objects with a 3-D box overlap of at least one quarter. A detector that applies the same box extraction to the thresholded mean of the per-pair images finds 38%, and to their product 54%, even with a threshold tuned per scene. Most of this gain comes from the learned detector. Keeping the pairs as separate channels adds fewer false boxes, better labels, and more rejected novel objects. In a measured office scene not used in training, networks trained on simulated copies of the room find all five objects with their classes and no false object. The classical detector finds three and adds one.",
+    "published_date": "2026-12-01",
+    "updated_date": "2026-12-01",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01454v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.01107",
+    "title": "Pareto-Optimal DD-Domain Pilot Reordering for OTFS-ISAC UAV Tracking",
+    "authors": [
+      "Tian Zhang",
+      "Zhirong Su"
+    ],
+    "abstract": "Orthogonal time--frequency space (OTFS) integrated sensing and communication (ISAC) matches the delay--Doppler (DD) kinematics of low-altitude UAVs, but its DD pilot pattern is usually left fixed. Reconfiguring this pattern can improve tracking, yet a scalar posterior Cramér--Rao bound (PCRB) aggregate masks the structured position and velocity effects. We demonstrate that, at a fixed pilot budget, reordering the pilot sublattice improves tracking more than densifying it. On a $64\\times64$ delay--Doppler grid, moving the pilot sublattice from the standard $(8,8)$ stride to the boundary-aligned $(9,9)$ stride raises the data fraction from $0.859$ to $0.882$ without changing the pilot count, and at $σ_a=15$~m/s$^2$ improves position and velocity PCRB by $20.88\\%$ and $19.80\\%$. The reordering is a Pareto improvement over the nominal on both PCRB and DD-grid data-bin rate, with $ΔR=-2.31\\times10^5$~bit/s. It also beats naive-densification $(7,7)$, which adds $56\\%$ pilots and yields a lower gain at positive rate cost. The position gain costs $1.5$~dB channel-estimation NMSE at $10$~dB SNR against a frame-matched baseline. Over $σ_a\\in[5,25]$~m/s$^2$ and grids $N\\in\\{64,96,128\\}$, the boundary-aligned stride is the Pareto-optimal reordering. An always-on $(9,9)$ weakly dominates any $(8,8)/(9,9)$ threshold policy, since reordering costs no pilots and increases the data fraction. A 5D bearing-state extension confirms the spatial lever is saturated: beam adaptation yields only $0.14\\%$. Velocity is governed by the Doppler stride reaching the Nyquist boundary, with a sub-leading $s_ν^2$ ordering among same-$n_{\\max}$ strides. Position gain decomposes additively: velocity transfer ($5.02\\%$) and delay Nyquist alignment ($16.04\\%$) sum to $20.88\\%$. The acceleration gain is bounded above by $7\\%$.",
+    "published_date": "2026-12-01",
+    "updated_date": "2026-12-01",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.01107v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.00934",
+    "title": "Hybrid Beamforming and Trajectory Design for Multi-static ISAC in Low-Altitude Cell-Free Networks",
+    "authors": [
+      "Chen Chaoran",
+      "Pan Zhiwen",
+      "Liu Nan"
+    ],
+    "abstract": "Motivated by low-altitude vehicular and emergency networking scenarios where fixed terrestrial infrastructure may suffer from blockage, sparse deployment, or temporary malfunction, this paper investigates a cell-free integrated sensing and communication (ISAC) network supported by multiple unmanned aerial vehicles (UAVs). Transmit UAVs jointly provide downlink communication services to ground users and sense a target, while spatially separated receive UAVs collect target echoes for cooperative multi-static sensing under central processing unit coordination. To account for the size, weight, and power limitations of aerial platforms, hybrid analog-digital beamforming with limited radio-frequency (RF) chains and continuous/discrete phase shifters is employed at the transmit UAVs. Weighted sum-rate (WSR) and max-min fairness (MMF) maximization problems are formulated by jointly optimizing digital beamformers, analog phase shifters, and UAV trajectories under transmit power budgets, sensing signal-to-noise ratio (SNR) requirements, phase shifter constraints, mobility constraints, collision-avoidance constraints, and flight-region constraints. To solve the resulting coupled non-convex problems, penalty dual decomposition (PDD)-based algorithms are developed by introducing auxiliary variables that decouple trajectory-dependent communication channels, hybrid beamforming products, and multi-static sensing constraints. Efficient block updates are derived for the hybrid beamformers, auxiliary variables, and UAV trajectories. Simulation results show that the proposed hybrid designs approach the fully digital benchmark under the considered settings while requiring fewer RF chains, and outperform representative baselines.",
+    "published_date": "2026-12-01",
+    "updated_date": "2026-12-01",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00934v1",
+    "comment": "Accepted for publication in the IEEE Transactions on Vehicular Technology"
+  },
+  {
+    "arxiv_id": "2612.00828",
+    "title": "Robust Pinching Antenna-Assisted ISAC for 3D Extended Target Sensing",
+    "authors": [
+      "Ruotong Zhao",
+      "Shaokang Hu",
+      "Yijia Zhang",
+      "Derrick Wing Kwan Ng"
+    ],
+    "abstract": "In this paper, we investigate a mode-selectable pinching antenna (PA)-assisted integrated sensing and communication (ISAC) system for three-dimensional extended-target (ET) sensing, where each dielectric waveguide operates in either downlink transmission or echo-reception mode. To characterize the ET geometry, we adopt a parametric surface-based target model and derive a hybrid Bayesian Cramér--Rao bound (HBCRB) that jointly accounts for the deterministic target pose, the partially known surface parameters, and the random subsection-wise target reflectivities. To account for mechanical PA-positioning errors that perturb the sensing geometric structure, we retain the sensing uncertainty in its geometric form and derive a closed-form upper bound on the resulting communication channel error. Building on these results, we formulate a robust joint design problem to determine the waveguide modes, transmit beamforming, sensing covariance matrix, and nominal PA positions that minimize the worst-case weighted HBCRB subject to robust communication quality-of-service constraints. The highly nonconvex design problem is efficiently addressed via a low-complexity penalty dual decomposition (PDD)-based algorithm that capitalizes on block successive upper-bound minimization, majorization--minimization, the S-procedure, and semidefinite relaxation. Simulation results demonstrate that the proposed design substantially outperforms conventional PA systems and distributed antenna systems. In particular, (i) echo strength plays a more prominent role when prior knowledge of the ET surface is limited, whereas angular diversity becomes increasingly beneficial as the surface prior strengthens, and (ii) adaptive waveguide-mode selection and PA positioning jointly improve ET parameter estimation by reducing bistatic propagation loss and establishing complementary transmit-receive viewing angles.",
+    "published_date": "2026-12-01",
+    "updated_date": "2026-12-01",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00828v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2612.00601",
+    "title": "CORDIS-Track: Tracking-Aware Coordinated Resource Allocation for Distributed Cell-Free ISAC",
+    "authors": [
+      "Mehdi Zafari",
+      "Rang Liu",
+      "A. Lee Swindlehurst"
+    ],
+    "abstract": "In cell-free integrated sensing and communication (ISAC) networks, distributed access points (APs) can track moving targets while serving users. A high signal-to-clutter-plus-noise ratio (SCNR) in a single slot does not guarantee reliable tracking over time. Missed detections can compound tracking uncertainty over successive slots, even when the sensing conditions in a slot are favorable. We propose CORDIS-Track, a distributed framework that coordinates beamforming and power allocation using the predicted error covariance of each track. In each slot, it weights each sensing link by the expected reduction in position uncertainty per unit of additional measurement information. A consensus alternating direction method of multipliers (ADMM) algorithm coordinates the APs under per-user signal-to-interference-plus-noise ratio (SINR) requirements and per-AP power limits. In simulations with 2 to 12 drones, CORDIS-Track reduces track failures by 58% to 64% relative to CORDIS-ADMM, our earlier method that weights all targets equally, and by 20% to 36% relative to a baseline that balances the SCNR across targets, with comparable coordination overhead and the SINR constraints met in at least 99.86% of the slots. It also reduces the tracking error for frequently tracked targets and performs within 2.0 percentage points of a centralized solution on the same episodes.",
+    "published_date": "2026-12-01",
+    "updated_date": "2026-12-01",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00601v1",
+    "comment": "5 pages, 2 figures, 1 table. Camera-ready version presented at the 60th Asilomar Conference on Signals, Systems, and Computers (2026). Builds on CORDIS (https://arxiv.org/abs/2609.12195)"
+  },
+  {
+    "arxiv_id": "2612.00412",
+    "title": "Tensor Decomposition in Wireless Communications: From Mathematical Foundations to Practical Implementation for 6G MIMO-OFDM Systems",
+    "authors": [
+      "Boyu Ning",
+      "Xiao-Feng Gong",
+      "Peilan Wang",
+      "Songjie Yang",
+      "Lipeng Zhu",
+      "Weidong Mei",
+      "Ruoyu Zhang",
+      "Jun Fang",
+      "Zhi Chen",
+      "Emil Bj{ö}rnson",
+      "Rui Zhang",
+      "Lieven De Lathauwer"
+    ],
+    "abstract": "Tensor decomposition extends matrix factorization to multi-way arrays, enabling low-rank representations of high-dimensional data while preserving their inherent multilinear structure. Orthogonal frequency-division multiplexing (OFDM)-based waveforms remain a basis for ongoing 3rd Generation Partnership Project studies of sixth-generation (6G) radio systems. Combining OFDM with multiple-input multiple-output (MIMO) transmission provides a relevant framework for investigating 6G signal processing. In particular, larger antenna arrays, wider bandwidths, Doppler effects, and integrated sensing motivate tensor methods that exploit coupled spatial, frequency, and temporal structures. This paper provides comprehensive guidance on these methods, connecting mathematical foundations with practical implementation in MIMO-OFDM scenarios relevant to 6G. We begin with the fundamental definitions and operations of tensors. Five fundamental decomposition models are presented: canonical polyadic decomposition, Tucker decomposition, Paratuck decomposition, block term decomposition, and tensor train decomposition. For each model, we discuss its mathematical formulation, matrix/vectorized representations, uniqueness conditions, and theoretical properties. Building on this foundation, we demonstrate the practical implementation of tensor decompositions for addressing key challenges in MIMO-OFDM systems, including channel modeling, denoising, estimation, prediction, precoding compression, space-time-frequency blind estimation, and integrated sensing and communications. Finally, we review practical tensor decomposition algorithms and their structured variants. A representative numerical example illustrates how decomposition models and physical structure guide channel estimation and sensing. We also introduce software tools available in the MATLAB and Python ecosystems.",
+    "published_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.00412v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2611.41512",
+    "title": "Deep Learning-Based Channel Estimation for Pinching Antenna-Enabled ISAC Systems",
+    "authors": [
+      "Alice Faisal",
+      "Mohamed Elsayed",
+      "Animesh Yadav",
+      "Ming Zeng",
+      "Yuanwei Liu",
+      "Octavia A. Dobre"
+    ],
+    "abstract": "Pinching antennas (PAs) offer a flexible and energy-efficient architecture for integrated sensing and communication (ISAC) systems. However, the PA-induced propagation structure produces compressed, rank-deficient observations, making channel estimation challenging, especially with limited pilot slots. Consequently, classical estimators struggle due to the resulting underdetermined and ill-conditioned low-rank channel estimation problem. Motivated by this challenge, this work proposes a novel long short-term memory (LSTM)-based learning architecture in which the recurrent structure captures temporal dependencies in the received pilots and enables reliable reconstruction of both communication and sensing channels despite the severe measurement compression. Building on the estimated sensing channel, a near-field multiple signal classification algorithm is further employed to recover target angle and range. The integration of learning-based channel reconstruction with model-based parameter extraction allows the proposed framework to preserve the geometric structure required for high-resolution sensing. Numerical evaluations demonstrate that the proposed LSTM estimator achieves robust and accurate channel reconstruction across a wide range of signal-to-noise ratios and array configurations, including short-pilot and variable-PA settings. Beyond outperforming classical estimation techniques, the architecture also offers substantial computational savings compared with state-of-the-art approaches, while achieving higher accuracy. These results establish the proposed LSTM-driven framework as a practical and computationally efficient solution for future PA-enabled ISAC systems.",
+    "published_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41512v1",
+    "comment": "Submitted to IEEE Transactions on Wireless Communications"
+  },
+  {
+    "arxiv_id": "2611.41041",
+    "title": "Value-Driven Agentic ISAC: From User Intent to Autonomous Service Provisioning",
+    "authors": [
+      "Biwei Li"
+    ],
+    "abstract": "The increasing autonomy of intelligent applications poses a challenge for integrated sensing and communication (ISAC) networks. Communication and sensing requirements change with task progress and environmental conditions, making service goals difficult to specify in advance. Conventional resource allocation methods typically assume predefined requirements, limiting their ability to adapt to evolving task needs. We propose an agent-in-the-loop ISAC framework for autonomous service-goal determination and adaptive resource allocation. At each decision epoch, an agent translates the user's high-level intent into a structured service goal using its current task state and environmental knowledge. The goal specifies communication demand and latency limits, sensing targets and accuracy requirements, and their task-dependent importance. It provides an explicit interface between agent-level decisions and network resource management. The network evaluates how well communication and sensing services fulfill the current goals and jointly allocates subchannels and transmit power to maximize the system value of service. Communication outcomes and sensing observations inform the agent's service goals for the next epoch. We develop a value-driven resource allocation method based on a Stackelberg mechanism that accounts for the benefits of shared sensing. Numerical experiments assess system value of service, communication and sensing resource use, and adaptation to changing service goals.",
+    "published_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "primary_category": "eess.SY",
+    "categories": [
+      "eess.SY"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41041v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2611.40974",
+    "title": "Prototype and Real-Time Over-The-Air Evaluation of Millimeter Wave Integrated Sensing and Communication Transceiver at Edge",
+    "authors": [
+      "Jai Mangal",
+      "Antriksh Choudhary",
+      "Ahilan R",
+      "Sumit Darak",
+      "Utkarsh Tripathi",
+      "Shobha Sundar Ram"
+    ],
+    "abstract": "This paper presents the design and experimental validation of an end-to-end millimeter-wave integrated sensing and communications testbed at 28 GHz for next-generation vehicular networks. The prototype uses the Xilinx radio frequency system-on-chip 4x2 as the digital frontend and the Sivers EVK02004 and EVK02001 as the analog frontends for the base station and mobile user, respectively. Radar and communication signal processing is implemented entirely in real time on the edge via a hardware-software co-design approach, achieving acceleration factors of 7.10x and 52.10x, respectively, over the software baseline. We characterize nondeterministic pipeline jitter in the digital frontend that induces a 2.5 m ambiguity range, which cannot be removed by offline calibration. A custom synchronization core is designed to compensate for it in real time, bounding the range accuracy by the Fourier limit. Further, over-the-air measurements yield root-mean-square errors of 0.11 m in range and 2.69 degrees in azimuth, resolving up to 5 targets in a real radio environment. Subsequently, sensing-assisted beam-aligned directional communication achieves an error vector magnitude of -12 dB, a bit error rate of 10^{-5}, and a throughput of 0.20 Gbps using 16-QAM modulation over a 153.6 MHz bandwidth. We further quantify how radar beam misalignment degrades these metrics and demonstrate ISAC for sensing-assisted communication, in which the degradation in communication metrics reinitiates the sensing stage that restores beam alignment as the user moves.",
+    "published_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.40974v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2611.40060",
+    "title": "Feed-Port-Limited Localization in Pinching Antenna Cell-Free ISAC",
+    "authors": [
+      "Changhao He",
+      "Xin He",
+      "Dawei Yan",
+      "Haoyu Chen",
+      "Jiguang He"
+    ],
+    "abstract": "In a pinching-antenna system (PASS), several radiating elements share a single waveguide feed. We study how this architecture limits device-free target localization in cell-free integrated sensing and communication (ISAC), where passive targets are localized from their echoes as in radar and their scattering coefficients are unknown. We derive an upper bound on the rank of the equivalent Fisher information matrix for the target positions. The bound depends on the transmit covariance rank, the number of receive ports, and the rank of the nuisance derivatives. The bound applies to any number and placement of pinching elements. Under a signature-rank condition, it identifies when communication-only transmission yields a singular position information matrix. For a single target with independent feed streams and nonzero link responses, the position information is determined by the energy-weighted variation of the phase and log-amplitude gradients across transmit-receive port pairs. We optimize the transmit covariance for fixed element positions via a tight semidefinite relaxation and update the positions by coordinate search. With matched hardware and feed power under a normalized link budget, the design reduces the worst-target position error bound by 7-25 dB in median paired comparisons with fixed-array, movable-element, and PASS benchmarks. The median penalty for designing without the scattering phases is 0.6 dB. Under the phase-coherent point-scatterer model, distributed ports reduce the bound by 9-19 dB relative to the tested compact co-located deployments.",
+    "published_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.40060v1",
+    "comment": ""
+  },
+  {
     "arxiv_id": "2611.36122",
     "title": "Multimodal LLM-Assisted Optimization for Pinching-Antennas-Enabled ISAC",
     "authors": [
@@ -167,12 +615,12 @@
     ],
     "abstract": "In bistatic integrated sensing and communication (ISAC), clock asynchronism shifts the delay and Doppler measured from orthogonal frequency-division multiplexing (OFDM) echoes. The two stations may see different reflectors, so the receiver must identify which echoes belong to the same path before combining the two views. For partial path association, PreVote finds a common displacement in the directional delay and Doppler differences. One-to-one assignment at this displacement accepts compatible pairs and allows other paths to remain unmatched. Each station uses coherent compression to form a subcarrier vector and a slow-time vector per path. For range-Doppler estimation in reciprocal sensing, the center multiplies paired vectors without conjugation. The opposite constant clock terms cancel, and a correct pair yields twice the physical phase slopes of one path. A Cramer-Rao bound (CRB) for fixed identities and phase branches quantifies the shared clock uncertainty. At the higher signal-to-noise ratios tested, reciprocal fusion yields lower range and Doppler errors than both receivers using calibrated echoes. Under partial visibility, displacement-based matching recovers more targets with correct identities and prescribed accuracy than separate centering with the same fusion stage. Balancing directional energy and extending the common aperture improve Doppler accuracy, while carrier frequency variation increases error.",
     "published_date": "2026-11-23",
-    "updated_date": "2026-11-23",
+    "updated_date": "2026-12-04",
     "primary_category": "eess.SP",
     "categories": [
       "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.30221v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.30221v2",
     "comment": ""
   },
   {
@@ -182,17 +630,17 @@
       "Hyeonuk Kim",
       "Jeongwoo Park",
       "Nuria González-Prelcic",
-      "ChanByoung Chae",
+      "Chan-Byoung Chae",
       "Jeonghun Park"
     ],
     "abstract": "Integrated sensing and communications (ISAC) beamforming requires a sensing utility that is compatible with the communication rate and aligned with per-target angle estimation. Fisher information (FI)/Cramér--Rao bound (CRB) criteria depend on the angular units and generally involve coupled multi-target matrices, whereas sensing mutual information (SMI) is typically defined on aggregate response variables. This paper proposes Fisher-based local mutual information (F-LMI), a prior-aware bit-domain utility for multi-user multiple-input multiple-output (MU-MIMO) ISAC. F-LMI linearizes each target-specific range-compressed statistic around the angular prior mean and yields a closed-form local information gain. In the single-target case, it admits a Bayesian CRB (BCRB) log-ratio interpretation and is a locally consistent surrogate for the nonlinear parameter MI. For multiple targets, the prior-induced variations of the non-intended targets are marginalized into a beamformer-dependent interference-plus-noise covariance in each branch. We derive a fractional-programming algorithm with linear-system updates and scalar bisection. Monte Carlo simulations with nonlinear target-wise posterior-mean receivers show that F-LMI reduces the root-mean-square error (RMSE) by 5.0--14.7\\% relative to a target-indexed Bayesian-bound baseline at two matched rates in a closely spaced layout. Under a common basis-selection protocol, it also attains lower branch RMSE than aggregate and joint criteria.",
     "published_date": "2026-11-23",
-    "updated_date": "2026-11-23",
+    "updated_date": "2026-12-04",
     "primary_category": "eess.SP",
     "categories": [
       "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.30051v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.30051v2",
     "comment": ""
   },
   {
@@ -287,13 +735,13 @@
     ],
     "abstract": "ISAC systems enable simultaneous data transmission and environmental sensing using a common waveform. Characterizing their fundamental estimation-information performance limits is of core interest in information theory. In this paper, the achievable data rate for communications and the Miller-Chang-type CRB on sensing distortion are adopted as ISAC performance metrics, both of which are functionals of the ISAC waveform distribution. Our aim is to characterize the optimal input distributions across the entire CRB-rate Pareto boundary, corresponding to different sensing-communication tradeoff preferences. Three types of power constraint on input waveform are considered, namely, i) general power (GP), ii) maximum amplitude (MA), and iii) constant modulus (CM) constraints. Under these constraints, Pareto-optimal input distributions are shown to exhibit a common structural property: the directional component is uniformly distributed over the complex unit sphere; the power distribution is discrete (excluding the communication-optimal point under GP, where it follows a Gamma distribution induced by Gaussian inputs). We further investigate and characterize their Pareto-optimal sensing-communication preference dependent support structures. Finally, numerical algorithms are developed under GP and MA to trace their Pareto boundaries and determine corresponding optimal power distributions based on their respective support characteristics. From both analytical and numerical results, we conclude sensing prefers deterministic power while communication benefits from a richer distribution of power levels, thereby revealing the sensing-communication waveform uncertainty tradeoff in the fundamental power domain.",
     "published_date": "2026-11-20",
-    "updated_date": "2026-11-20",
+    "updated_date": "2026-11-30",
     "primary_category": "eess.SP",
     "categories": [
       "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2611.27022v1",
-    "comment": "24 pages, 6 figures"
+    "pdf_url": "https://arxiv.org/pdf/2611.27022v2",
+    "comment": "25 pages, 6 figures"
   },
   {
     "arxiv_id": "2611.24271",
@@ -447,82 +895,6 @@
     "comment": ""
   },
   {
-    "arxiv_id": "2611.19309",
-    "title": "Active-Element Configuration for Energy-Efficient Secure Near-Field ISAC With Hybrid RISs",
-    "authors": [
-      "Ling Zhuang",
-      "Ximing Xie",
-      "Fang Fang",
-      "Zhizhong Zhang"
-    ],
-    "abstract": "Hybrid active-passive reconfigurable intelligent surfaces (HRISs) are promising for secure near-field integrated sensing and communication (ISAC) through selective signal amplification and spherical-wave beam focusing. However, fixed active-element layouts limit flexibility in exploiting element-dependent near-field channels while balancing secrecy performance, sensing accuracy, and circuit power consumption. This paper develops a joint active-element configuration and transmission design for a large-aperture HRIS-assisted system, where sensing targets act as potential eavesdroppers. The design adapts both the number and spatial distribution of active elements by exploiting near-field phase and attenuation variations. We establish a bidirectional signal and power model with full-aperture reflection and active-subset amplification for downlink signals and uplink echoes. Based on the derived three-dimensional localization Cramér-Rao bound, we formulate a mixed-integer non-convex secrecy energy efficiency (SEE) maximization problem under user-rate, localization, and power constraints. To solve this problem, we propose an alternating optimization framework combining successive convex approximation, a penalty convex-concave procedure, and full-aperture reweighted group-sparse selection. The selection method scores and ranks elements to generate binary candidate configurations without exhaustive search. After refining continuous HRIS variables for each candidate, we select the feasible configuration with the highest genuine SEE. Simulation results demonstrate higher SEE with lower base station transmit power than fixed-layout HRIS schemes and a fully passive RIS baseline.",
-    "published_date": "2026-11-14",
-    "updated_date": "2026-11-14",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.19309v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2611.19178",
-    "title": "Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN",
-    "authors": [
-      "Alireza Fadakar",
-      "Yuchen Zhang",
-      "Andreas F. Molisch"
-    ],
-    "abstract": "Movable antennas (MAs) allow an integrated sensing and communication (ISAC) base station (BS) to reshape multiuser channels and angular sensitivity. For monostatic multiuser communication and multi-target elevation and azimuth estimation, we minimize the expected target-averaged angular Bayesian Cramér-Rao bound (BCRB) subject to per-user block-level and long-term rate requirements. To avoid repeated online optimization, we propose a two-timescale model-based graph neural network (TT-MBGNN) over antennas, users, and targets. The slow policy selects positions from long-term statistics to reduce movement overhead, while the fast policy learns complex corrections to a regularized zero-forcing (RZF) reference using post-movement channels and target-angle priors. We jointly train both policies through a differentiable model of rates and BCRB, without optimization-generated labels. Across tested rate requirements, the network yields lower sensing bounds than variants using a fixed array, RZF, or both, with any-user fast-rate violations in 0.31-2.63% of test blocks. Frozen policies provide competitive sensing bounds for unseen user and target counts, and ten fine-tuning epochs improve communication reliability at higher user counts. Across tested network sizes, our framework achieves up to 3 dB lower BCRB than an idealized alternating-optimization benchmark that uses known target reflection coefficients. The network computes precoders approximately 50-fold faster in matched batch-one tests.",
-    "published_date": "2026-11-14",
-    "updated_date": "2026-11-14",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.19178v1",
-    "comment": "13 pages, 5 figures. Submitted to IEEE for possible publication"
-  },
-  {
-    "arxiv_id": "2611.18196",
-    "title": "Movable Antenna-Aided ISAC: A Time- and Frequency-Division Framework",
-    "authors": [
-      "Yuyan Zhou",
-      "Haocheng Hua",
-      "Jie Xu",
-      "Rui Zhang"
-    ],
-    "abstract": "This paper investigates movable-antenna (MA)-enhanced integrated sensing and communication (ISAC) under time division duplex (TDD) and frequency division duplex (FDD) protocols, where sensing and communications occupy orthogonal time and frequency resources, respectively. A wideband target-position Cramér-Rao bound (CRB) is derived under a pulse-radar framework with pulse compression, incorporating delay and angle estimation error bounds in Cartesian coordinates. Both bounds depend on sensing power; the delay bound also depends on sensing bandwidth, while the angle bound depends on the effective aperture determined by the antenna position vector (APV). A worst-case position CRB over a prescribed target region ensures robust sensing performance. For multiuser downlink communication, joint APV and resource-allocation problems are formulated for TDD and FDD to maximize the minimum achievable user rate subject to the sensing requirement. An alternating optimization algorithm is developed for FDD, while TDD is addressed by searching over feasible sensing pulse numbers combined with APV optimization. Representative scenarios clarify how MA improves channel orthogonality and enlarges the sensing aperture, and how these effects shape the TDD/FDD rate comparison. Numerical results show that APV optimization enlarges the communication-sensing tradeoff region over fixed-position antenna benchmarks. The optimized configurations exhibit distinct tendencies: TDD favors a larger antenna position variance, whereas FDD favors better channel orthogonality among users.",
-    "published_date": "2026-11-13",
-    "updated_date": "2026-11-13",
-    "primary_category": "cs.IT",
-    "categories": [
-      "cs.IT"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.18196v1",
-    "comment": "13 pages, 9 figures, 1 table"
-  },
-  {
-    "arxiv_id": "2611.16624",
-    "title": "Certified Dynamic Subspace Optimization for Bayesian ISAC Design",
-    "authors": [
-      "Zongyao Zhao",
-      "Cheng-Jie Zhao",
-      "Zhaolin Wang",
-      "Qingjiang Shi",
-      "Yuanwei Liu"
-    ],
-    "abstract": "Full-space covariance optimization is costly in large-array Bayesian integrated sensing and communication (ISAC). A fixed transmit subspace can reduce this cost, but the resulting optimality loss depends on the posterior distribution. In this paper, a certified dynamic subspace method is developed for angle Bayesian Cramér-Rao bound (BCRB) minimization under joint angle and complex-gain uncertainty. For uniform linear arrays, exact response preservation over a nondegenerate posterior angular interval requires the full antenna space. Subspace sufficiency is therefore assessed through full-space objective-gap bounds. A communication-feasible basis is initialized from the user-channel span and local BCRB sensitivity. Restricted semidefinite programs are then solved. Primal restoration and dual repair yield gap bounds that remain valid after lossless user-beam recovery. When an accurate restricted solve does not certify the requested tolerance, the basis is expanded using a direction identified from the covariance dual slacks. Under a strict communication-power margin, joint uniqueness of the restricted optimal dual multipliers is established. With exact restricted solves, this uniqueness guarantees strict BCRB improvement after certificate-driven expansion. Numerical results validate the bounds against full-space references for the sampled problems. Compared with a fixed Fisher ordering, the proposed method can reach the same certificate target with fewer dimensions. On large arrays, total runtime is reduced relative to the full-space and factorized baselines at matched certificate targets.",
-    "published_date": "2026-11-12",
-    "updated_date": "2026-11-12",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.16624v1",
-    "comment": "19 pages, 10 figures, submitted to IEEE journal"
-  },
-  {
     "arxiv_id": "2611.16305",
     "title": "Physics-Aware Transformer-Based Beamforming Optimization for Near-Field E-MIMO ISAC Systems",
     "authors": [
@@ -539,121 +911,6 @@
       "eess.SP"
     ],
     "pdf_url": "https://arxiv.org/pdf/2611.16305v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2611.15674",
-    "title": "A Four-Branch Radar Target Simulator with Fractional Delay on a PlutoSDR",
-    "authors": [
-      "Florian Euchner",
-      "Stephan ten Brink"
-    ],
-    "abstract": "Repeatable test setups support the development and evaluation of integrated sensing and communications (ISAC) hardware and algorithms. Commercial radar target simulators are expensive, while sub-6 GHz ISAC experiments often need only tens of megahertz of bandwidth within their available spectrum allocation. This makes simpler, low-cost test hardware attractive. We present a low-cost, open-source radar target simulator based on an ADALM-Pluto without hardware modification, supporting four independently configurable targets and analog bandwidths up to 56 MHz. The FPGA generates echoes with independent delays, Doppler shifts and gains, using fractional-delay filters for sub-sample adjustment. For motion-consistent echoes, delay and carrier phase are updated together to reproduce both changing range and frequency-dependent Doppler shifts. Over-the-air measurements demonstrate simultaneous echoes, sub-sample delay adjustment, and smooth target motion between sample positions. The FPGA source, firmware and on-device web interface are publicly available.",
-    "published_date": "2026-11-11",
-    "updated_date": "2026-11-11",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.15674v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2611.14250",
-    "title": "CFAR Detection on Non-Coherently Integrated Angular Maps for mmWave Radio SLAM",
-    "authors": [
-      "Paolo Tosi",
-      "Ossi Kaltiokallio",
-      "Marcus Henninger",
-      "Silvio Mandelli",
-      "Mikko Valkama"
-    ],
-    "abstract": "Reliable multipath detection is essential for millimeter-wave simultaneous localization and mapping (SLAM), where propagation paths reflecting off the environment provide geometric constraints beyond the dominant line-of-sight component. This paper develops constant false alarm rate (CFAR)-based detectors for beam-swept bistatic integrated sensing and communications (ISAC). Starting from conventional CFAR on the I/Q datacube, we derive a modified detector for non-coherently integrated angular power maps, where the post-integration noise statistics differ from those assumed by standard cell-averaging CFAR. To improve practicality, we introduce a multi-cell cell-under-test formulation and a plus-shaped training window that reduces computational cost while accounting for sidelobe structure. The proposed methods are evaluated on experimental 60 GHz indoor measurements using a snapshot-SLAM estimator. Compared with a singular value decomposition (SVD)-based detector, the proposed CFAR approaches reduce the overall positioning RMSE from 0.30 m to 0.24-0.26 m, with the largest improvement in non-line-of-sight snapshots. The multi-cell non-coherent detector further lowers the computational complexity without degrading positioning accuracy, demonstrating its suitability for practical multipath radio-SLAM.",
-    "published_date": "2026-11-10",
-    "updated_date": "2026-11-10",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.14250v1",
-    "comment": "6 pages, 4 figures, 1 table. This work has been submitted to the IEEE for possible publication"
-  },
-  {
-    "arxiv_id": "2611.12166",
-    "title": "Joint Power and Adaptive-Constellation Optimization for OFDM-ISAC Systems",
-    "authors": [
-      "Benedikt Geiger",
-      "Linus Hampel",
-      "Laurent Schmalen"
-    ],
-    "abstract": "Next-generation wireless systems are expected to support integrated sensing and communications (ISAC). However, sensing imposes different requirements on the power allocation (PA) and the modulation format than communications, leading to a fundamental trade-off in frequency-selective channels. In this paper, we jointly optimize the PA and modulation format for orthogonal frequency division multiplexing (OFDM)-based ISAC systems, considering both target detection and tracking. We first derive an upper bound on the mutual information to predict the communication performance for power-constellation allocation. We then use an autoencoder (AE) to learn a family of finite constellations that realizes the allocation under different sensing constraints without retraining. The results show that tracking alleviates the sensing & communications (S&C) tradeoff compared with initial detection, and that the PA and the modulation dominate the S&C trade-off at low and high signal-to-noise ratios (SNRs), respectively. At intermediate SNR, the proposed joint optimization significantly outperforms individual optimizations, while the pretrained adaptive constellation family almost fully realizes the predicted allocation gains.",
-    "published_date": "2026-11-09",
-    "updated_date": "2026-11-09",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.12166v1",
-    "comment": "Accepted at 1st IEEE Conference on Integrated Sensing and Communications (ISAC), Lisbon, Portugal, Nov. 2026"
-  },
-  {
-    "arxiv_id": "2611.12082",
-    "title": "Prospective Importance-based Cognitive Pilot Design for Semantic Sensing in ISAC Systems",
-    "authors": [
-      "Guanping Shang",
-      "Anzheng Tang",
-      "Zeyan Zhuang",
-      "Shenghui Song"
-    ],
-    "abstract": "Semantic sensing enables integrated sensing and communication (ISAC) systems to acquire environmental information relevant to downstream tasks. However, existing pilot design methods either rely on static pilot configurations or learn end-to-end pilot selection policies, without explicitly evaluating the semantic contribution of candidate pilot locations. In this work, we propose a cognitive semantic sensing framework for human activity recognition in orthogonal frequency division multiplexing (OFDM)-ISAC systems. Rather than directly learning a high-dimensional mapping from observations to pilot locations, we introduce a semantic importance weight (SIW) to measure the semantic contribution of each candidate pilot location. Leveraging the information bottleneck (IB) principle and the mutual information-minimum mean-square error (I-MMSE) relationship, SIW assigns high values to future time-frequency (TF) channel coefficients that are both difficult to infer from the preceding observations and valuable for downstream inference. To efficiently obtain the SIW, we further develop a conditional diffusion model that predicts the corresponding uncertainty through denoising covariance estimation. Experiments on a real-world Wi-Fi sensing dataset show that the proposed method consistently outperforms baselines across different signal-to-noise ratios (SNRs) and pilot budgets.",
-    "published_date": "2026-11-09",
-    "updated_date": "2026-11-09",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.12082v1",
-    "comment": "The paper has been submitted to the 2027 WCNC conference"
-  },
-  {
-    "arxiv_id": "2611.11956",
-    "title": "Bistatic UAV-Based 3D SAR Imaging Using Integrated Sensing and Communications Transceivers",
-    "authors": [
-      "Akanksha Sneh",
-      "Krishna Ayyagari",
-      "Vivaswan Nawani",
-      "Shobha Sundar Ram"
-    ],
-    "abstract": "Integrated sensing and communication (ISAC) frameworks enable autonomous systems to jointly perform radar sensing and wireless communication using common spectral and hardware resources. Prior art on ISAC-enabled UAV for SAR focused on monostatic configurations for two-dimensional target imaging. In this work, we propose a bistatic UAV tomographic SAR framework in which the IEEE~802.11ad waveform, RF hardware, and spectral resources are jointly utilized for communication and radar sensing for three-dimensional (3D) localization of complex targets. Specifically, we demonstrate how communication packets transmitted from a master ISAC transceiver UAV to a passive receiver UAV are exploited for timing and frequency synchronization, motion compensation, and 3D localization of targets, without requiring auxiliary infrastructure on the passive receiver for these tasks. We evaluate the proposed framework for localizing automotive targets over elevated terrain, with Monte Carlo simulations modeling synchronization and platform motion errors. The results demonstrate improved localization accuracy compared with conventional InSAR-based localization. The interplay between radar and communication performances are further evaluated using diverse modulation schemes.",
-    "published_date": "2026-11-09",
-    "updated_date": "2026-11-09",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.11956v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2611.11206",
-    "title": "Synergizing CKM and ISAC for Environment-Aware Wireless Networks",
-    "authors": [
-      "Juncong Zhou",
-      "Yilong Chen",
-      "Yuan Guo",
-      "Zixiang Ren",
-      "Han Hu",
-      "Jie Xu",
-      "Rui Zhang"
-    ],
-    "abstract": "Channel knowledge map (CKM) and integrated sensing and communications (ISAC) have emerged as two key technologies for sixth-generation (6G) and beyond wireless networks, enabling a new paradigm toward environment-aware system design. CKMs provide static or stochastic wireless environment information a priori by learning location-dependent mappings from transceiver positions to channel knowledge of various types, whereas ISAC exploits wireless signals to sense environmental objects in real time. CKM and ISAC have primarily been studied separately in prior works, while their integration offers a promising approach for enhancing the environment awareness of 6G networks and further improving both sensing and communication capabilities. On the one hand, sensing can support CKM construction by providing location-tagged measurements and richer environmental observations, while also enabling real-time CKM refinement in dynamic environments. On the other hand, CKM can enhance sensing by offering prior environmental information for clutter mitigation, and CKM and sensing information can be jointly leveraged to improve communications. This article provides an overview of the complementary interactions between CKMs and ISAC, with particular emphasis on three design approaches: sensing-assisted CKM construction and refinement, CKM-assisted sensing, and joint CKM- and sensing-enhanced communications. We also discuss future research directions for achieving environment-aware wireless networks.",
-    "published_date": "2026-11-08",
-    "updated_date": "2026-11-08",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.11206v1",
     "comment": ""
   },
   {
@@ -680,45 +937,6 @@
     "comment": ""
   },
   {
-    "arxiv_id": "2611.10355",
-    "title": "From Radio Measurements to Sensing Services: A 3GPP Perspective on Multi-UAV Tracking with Networked ISAC",
-    "authors": [
-      "Xingqin Lin"
-    ],
-    "abstract": "Integrated sensing and communication (ISAC) can turn radio measurements into networked sensing services, but accurate position estimates alone do not ensure useful tracking. Missed targets, late acquisition, track interruptions and aging observations also shape the information available to an application. This article examines tracking of noncooperative unmanned aerial vehicles (UAVs) from a Third Generation Partnership Project (3GPP) perspective. It connects sensing-service requirements and network architecture to three information interfaces: receiver search regions, measurement context and track validity. A five-UAV case study in a 3GPP urban scenario and a ray-traced San Francisco scene illustrates the tradeoff between target coverage and extra outputs, the distinction between acquisition and ongoing continuity, and the value of testing a static mission envelope before adding adaptation. An observation-age example explains how a state predicted to the present can still rely on old evidence. The resulting lessons are to align receiver search with requested coverage, preserve measurement time and uncertainty, and assess coverage, ambiguity and timeliness together. We conclude by pointing out fruitful avenues for further work in sensing design, calibration and service validation.",
-    "published_date": "2026-11-07",
-    "updated_date": "2026-11-07",
-    "primary_category": "cs.NI",
-    "categories": [
-      "cs.NI"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.10355v1",
-    "comment": "7 pages, 6 figures"
-  },
-  {
-    "arxiv_id": "2611.09544",
-    "title": "Sparse Array-Inspired Frame Structure Design for 5G NR ISAC",
-    "authors": [
-      "Haisu Wu",
-      "Hong Ren",
-      "Cunhua Pan",
-      "Yuqing Chen",
-      "Ruizhe Wang",
-      "Jun Tang",
-      "Dongming Wang",
-      "Jiangzhou Wang"
-    ],
-    "abstract": "Integrated sensing and communication (ISAC) has emerged as a promising paradigm for future wireless networks. However, the extensive occupation of time-frequency resources for sensing limits the communication capacity. To address the resource conflict, this paper proposes a novel sparse sensing frame structure aligned with the 5G new radio (5G NR) resource grid at the slot and physical resource block (PRB) levels through a predefined sensing-pattern block. Specifically, inspired by the design of two-dimensional (2D) sparse antenna arrays, we map the sparse spatial geometries onto the time-frequency resource grid. By leveraging the hole-free property of the difference coarray, we eliminate the range-velocity ambiguity and cast the sensing signals into a reconstructed higher-order tensor representation. For efficient parameter estimation, we propose a novel binary-tree-based tensor train decomposition (BT-TTD) algorithm that extracts lower-dimensional tensor train cores (TT-cores) and executes a Vandermonde-prior-guided rectified alternating least squares (RecALS) algorithm. Simulation results validate that the proposed scheme achieves competitive estimation accuracy with reduced complexity. Furthermore, we investigate the topological properties of various sparse patterns, revealing the inherent trade-off among sensing accuracy, resource occupancy, and computational complexity.",
-    "published_date": "2026-11-06",
-    "updated_date": "2026-11-06",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.09544v1",
-    "comment": "16 pages, 7 figures, 2 tables"
-  },
-  {
     "arxiv_id": "2611.09435",
     "title": "Pinching Antenna Systems (PASS) for Air-Ground Integrated Sensing and Communications (ISAC)",
     "authors": [
@@ -739,46 +957,6 @@
     "comment": "5 pages, 6 figures"
   },
   {
-    "arxiv_id": "2611.08809",
-    "title": "Sensing-Based Communication: A Non-Orthogonal Passive Reflection Framework for ISAC",
-    "authors": [
-      "Xin Xiong",
-      "Mathew Salas",
-      "Sihua Shao",
-      "Chen Chen",
-      "Mostafa Hassanalian",
-      "Rafael Fierro"
-    ],
-    "abstract": "While integrating uplink without disrupting the primary downlink remains a critical challenge for existing reflective communication systems, this paper proposes a non-orthogonal passive integrated sensing and communication (ISAC) mechanism termed Sensing-based Communication. Originating from and validated within an optical retro-reflective system, this mechanism possesses an underlying wave-agnostic architecture with the potential to be generalized across other physical modalities. It leverages incident downlink signals for parasitic modulation via passive tags. By relying solely on fundamental on-off keying (OOK) reflection, the tag unifies the reflective sensing channel and the uplink communication channel, and simultaneously achieves both sensing and duplex communication. Consequently, our approach introduces uplink capability without sacrificing the downlink data rate or consuming additional spectrum resources. At the receiver, we design a joint decoding architecture combining cross-correlation computation and successive interference cancelation (SIC) to fully exploit the degrees of freedom in broadband signals for multi-user interference suppression. We derive closed-form expressions for the interference and bit error rate (BER) assuming zero-mean Gaussian signals. Using an experimental testbed, we validate the pivotal theoretical finding, the scaling relationship of SINR with signal bandwidth and cross-correlation time--where linear regression yields a strong goodness-of-fit with $R^2 = 0.9688$. Furthermore, evaluations under noise-like orthogonal frequency division multiplexing (OFDM) waveforms exhibit high consistency between theoretical derivations and simulation data ($R^2 = 0.9372$, mean absolute percentage error, $\\text{MAPE} = 14\\%$), confirming the model's accuracy and waveform generalizability.",
-    "published_date": "2026-11-06",
-    "updated_date": "2026-11-06",
-    "primary_category": "cs.IT",
-    "categories": [
-      "cs.IT",
-      "eess.SP",
-      "eess.SY"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.08809v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2611.08658",
-    "title": "Physical Sensing Verification for Cognitive ISAC against UAV Spoofing via Digital Twins",
-    "authors": [
-      "Seyed Bagher Hashemi Natanzi",
-      "Bo Tang"
-    ],
-    "abstract": "As integrated sensing and communication (ISAC) lets 5G and 6G base stations detect drones, software agents will act on these detections, so a replayed signal can plant a phantom drone that triggers real actions. This paper proposes a wall-based physical check for such cognitive ISAC systems. A digital twin (DT) predicts the delay and angle of a genuine target's wall echo. A relay can fake the direct echo's range but, standing elsewhere, not the direction of its own wall echo. The paper proves that line-of-sight beam steering cannot expose a matched relay, and that, under stated conditions, a single-antenna relay faking a wall echo leaves a telltale echo where a genuine target leaves none. In a pre-registered ray-tracing study, the twin's evidence separated genuine targets and replays perfectly (AUC 1.000), and a later-registered passive check without extra transmission accepted every held-out genuine target and no replay. The primary active probe was inconclusive (5.3% false acceptances against a 5% limit), lacking threshold margin. At the evaluated relay positions, the conditional bound certifies 3 of 24 held-out streets against adaptive or fixed single-antenna relay signals meeting its conditions, reproduced on fresh streets. Doubling the bandwidth raises this to 11 of 24.",
-    "published_date": "2026-11-05",
-    "updated_date": "2026-11-16",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.08658v2",
-    "comment": "6 pages"
-  },
-  {
     "arxiv_id": "2611.08331",
     "title": "Electromagnetically Consistent Monostatic ISAC Beamforming: Mutual Coupling, Active Mismatch and Tx-Rx Leakage in Compact Dipole Arrays",
     "authors": [
@@ -797,46 +975,6 @@
     ],
     "pdf_url": "https://arxiv.org/pdf/2611.08331v1",
     "comment": "6 pages, 9 figures, 2 tables. Submitted to IEEE ICC 2027"
-  },
-  {
-    "arxiv_id": "2611.07803",
-    "title": "Reliable Bistatic Ranging With Unreliable Communication Payloads",
-    "authors": [
-      "Fangping Yu",
-      "Fan Liu",
-      "Yifeng Xiong",
-      "Jie Yang",
-      "Lei Xie",
-      "Shi Jin"
-    ],
-    "abstract": "This paper addresses a key challenge in bistatic integrated sensing and communications (ISAC): \\textit{How to achieve reliable ranging using communication data signals that cannot be reliably recovered?} In modern communication systems, data payloads typically occupy far more time-frequency resources than pilots, offering substantially more observations to improve sensing accuracy. Exploiting them requires recovering the transmitted symbols to form sensing references. However, propagation and reflection losses can severely weaken target echoes. The sensing receiver may therefore be unable to recover data transmitted at a high rate selected for communication users. We first show that, at low signal-to-noise ratios (SNRs), using hard symbol decisions as sensing references can introduce a persistent bias in the estimated channel impulse response (CIR). This bias produces an error floor and spurious peaks in the power delay profile (PDP) that persist even after coherent accumulation over a large number of observations. To address this limitation, we develop a pilot-initialized expectation-maximization (EM) estimator that iteratively refines the CIR using posterior symbol moments. Under local regularity conditions and successful initialization, we establish that the EM method converges to the local maximum-likelihood (ML) solution for a sufficiently large number of OFDM data symbols. The converged estimator is asymptotically unbiased, where the CIR estimation mean-square error (MSE) at each delay bin decays as $O(1/M)$ by accumulating $M$ data symbols. Thus, estimation error can vanish through sufficient accumulation even while symbol recovery remains highly unreliable. Numerical results validate the proposed method, demonstrating substantially higher target detection probabilities than pilot-only and hard-decision-based bistatic ranging under the same low-SNR conditions.",
-    "published_date": "2026-11-05",
-    "updated_date": "2026-11-05",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.07803v1",
-    "comment": "13 pages, 7 figures, submitted to IEEE for possible publication"
-  },
-  {
-    "arxiv_id": "2611.07577",
-    "title": "When Does Inter-BS Interference Hurt Sensing in ISAC? An Exact Fisher Information Analysis under Finite-Alphabet Interference",
-    "authors": [
-      "Kawon Han",
-      "Kaitao Meng",
-      "Fan Liu",
-      "Christos Masouros"
-    ],
-    "abstract": "In networked integrated sensing and communication (ISAC), a base station (BS) performing sensing using its own downlink signals is subject to interference from the downlink transmissions of neighboring BSs. This paper investigates the impact of the signal constellation and waveform on the sensing performance in the presence of such inter-BS interference. For any linear receiver, we show that the mean-squared cross-ambiguity between two random ISAC signals is invariant to the modulation bases and constellations. We then derive the exact Fisher information under finite-alphabet interference with a flat-fading link, which equals the interference-free Fisher information scaled by $1-γ\\,\\mmse_{\\C}(γ)$, where $γ$ denotes the interference-to-noise ratio (INR) and $\\mmse_{\\C}$ is the minimum mean-square error (MMSE) in estimating an interfering data symbol from its noise-corrupted observation at the sensing receiver. Consequently, Gaussian interference is the worst case and corresponds to the CRB loss of the matched filtering, whereas finite-alphabet interference induces a non-monotonic CRB loss that peaks at intermediate INR and vanishes at high INR. The loss is waveform-independent for the flat-fading BS-BS link, and an expectation-maximization (EM) interference-cancellation receiver approaches the theoretical bound for delay estimation.",
-    "published_date": "2026-11-05",
-    "updated_date": "2026-11-05",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2611.07577v1",
-    "comment": "6 pages, 4 figures, submitted to IEEE possible publication"
   },
   {
     "arxiv_id": "2611.06853",
@@ -1426,151 +1564,46 @@
     "comment": "5 pages, 3 figures. Submitted to ICASSP 2027"
   },
   {
-    "arxiv_id": "2609.29741",
-    "title": "Toward Reliable and Accurate Predictive ISAC in Mobile mmWave Networks",
+    "arxiv_id": "2611.08809",
+    "title": "Sensing-Based Communication: A Non-Orthogonal Passive Reflection Framework for ISAC",
     "authors": [
-      "Atefeh Rezaei",
-      "Vahid Jamali",
-      "Falko Dressler"
+      "Xin Xiong",
+      "Mathew Salas",
+      "Sihua Shao",
+      "Chen Chen",
+      "Mostafa Hassanalian",
+      "Rafael Fierro"
     ],
-    "abstract": "Integrated sensing and communications (ISAC) systems offer a promising framework for beam tracking, which enhances channel awareness and improves communication reliability in mobile millimeter wave (mmWave) networks. Motivated by this, we propose a low-complexity, model-driven channel state information (CSI) framework with integrated channel prediction capability in ISAC-enabled systems. To reduce the overhead of CSI acquisition and uplink feedback, the proposed framework leverages predicted target sensing parameters to construct partial CSI from both line-of-sight (LoS) and detected non-line-of-sight (NLoS) components. Exploiting this partial CSI, we formulate a beamforming optimization problem that minimizes the worst targets' Cramér-Rao bound (CRB) under per-user communication constraints. This problem is non-convex and highly non-linear; therefore, we develop an efficient suboptimal solution using successive convex approximation (SCA) and Schur-complement-based decomposition techniques, and we evaluate its complexity in comparison with other approaches. Moreover, since obtaining the absolute phase of the channel paths may require additional pilot resources, we formulate a robust beamforming design that does not assume this knowledge, and propose a solution based on sample averaging. Numerical results demonstrate that the ISAC-based robust channel prediction and localization framework significantly improves prediction accuracy and link reliability compared with conventional schemes, such as communication-based localization and tracking and separated sensing and communication. These results highlight the potential of ISAC for reliable, adaptive, and high-frequency, blockage-prone wireless networks. Furthermore, the performance of the proposed framework is evaluated under severe blockage scenarios, which further demonstrates enhanced network reliability.",
-    "published_date": "2026-09-24",
-    "updated_date": "2026-09-24",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2609.29741v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2610.00216",
-    "title": "RIS-Assisted Secure ISAC: Fundamentals, Applications, and Future Directions",
-    "authors": [
-      "Zhendong Li",
-      "Jinyuan Huang",
-      "Weichun Zhao",
-      "Zhou Su",
-      "Enyu Shi",
-      "Wen Chen"
-    ],
-    "abstract": "Integrated sensing and communication (ISAC) has emerged as a key enabler for sixth-generation (6G) networks, yet its broadcast nature at the physical layer leaves transmissions vulnerable to malicious eavesdropping, particularly when physical blockages degrade direct links. Reconfigurable intelligent surface (RIS) offers a promising defense paradigm at the physical layer to address these issues, by reconstructing virtual line-of-sight links and dynamically reshaping the spatial propagation environment. In this article, we provide a comprehensive overview of RIS-assisted secure ISAC systems, covering its fundamentals, practical applications, and open future research directions. We first outline cooperative deployment topologies and basic electromagnetic operating principles. We then analyze the technical advantages of passive RIS integration in mitigating bottlenecks in resource competition across communication secrecy, sensing precision, and hardware sustainability. We also present representative applications, including urban vehicular networks, monitoring with unmanned aerial vehicle support, industrial Internet-of-thing, and privacy in smart homes. A case study quantifies gains in secrecy rate and spatial nulling capabilities achieved through joint active and passive beamforming under full blockage of direct links. Finally, we identify key open challenges and future research directions to enable practical, scalable, and intelligent deployment of RIS-assisted secure ISAC systems.",
-    "published_date": "2026-09-22",
-    "updated_date": "2026-09-22",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2610.00216v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2609.23323",
-    "title": "Robust Beamforming and Antenna Position Optimization for MA-Assisted ISAC with Imperfectly Positioned MAs",
-    "authors": [
-      "Zeyuan Zhang",
-      "Ning Wei",
-      "Ahmad Bazzi",
-      "Boyang Jia",
-      "Huimin Tang",
-      "Huai Wang",
-      "Yue Xiu"
-    ],
-    "abstract": "This paper investigates robust beamforming and antenna position design for movable antenna (MA)-enabled integrated sensing and communication (ISAC) systems under antenna position errors. In particular, deviations between the actual and nominal antenna positions in practical MA arrays are inevitable due to limited mechanical accuracy. Therefore, the conventional ISAC design based on nominal positions may suffer from substantial performance degradation. To address this issue, we consider a monostatic downlink MA-ISAC system in which each transmission frame consists of a low-power pilot and an ISAC payload. The target angle, reflection coefficient, and antenna position-error vector are jointly estimated based on these two observations, thereby enabling sensing with imperfectly known antenna positions. We derive the resulting angle Cramer-Rao bound (CRB) and formulate a problem that minimizes its worst-case value subject to each user's signal-to-interference-plus-noise ratio (SINR) requirement under all possible position errors. By exploiting a common phase-response decomposition, we obtain tractable reformulations and develop an alternating optimization (AO) algorithm for the beamforming vectors and nominal antenna positions. Numerical results demonstrate that, compared with conventional nominal-position designs, the proposed robust scheme achieves improved communication reliability while maintaining competitive sensing accuracy under practical antenna position uncertainty.",
-    "published_date": "2026-09-20",
-    "updated_date": "2026-09-20",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2609.23323v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2609.20092",
-    "title": "Tri-Hybrid Beamforming Design for Large-Scale MIMO ISAC Systems",
-    "authors": [
-      "Tianyu Fang",
-      "Mengyuan Ma",
-      "Markku Juntti",
-      "Inkyu Lee",
-      "Joonhyuk Kang",
-      "Nhan Thanh Nguyen"
-    ],
-    "abstract": "Tri-hybrid multiple-input multiple-output (MIMO) architectures have been proposed as a promising solution for enabling energy-efficient communications systems in large-scale antenna arrays by replacing conventional antenna arrays in hybrid beamforming (HBF) systems with low-cost dynamic metasurface antennas (DMAs). In this work, we investigate beamforming design for integrated sensing and communications (ISAC) systems based on tri-HBF architectures, with the objective of jointly enhancing the communications sum rate and sensing sum mutual information. Specifically, we formulate a weighted multi-objective optimization problem that balances communications throughput and sensing mutual information, subject to a total transmit power consumption constraint and the physical limitations inherent to tri-HBF architectures. By exploiting the problem structure, we develop an efficient iterative algorithm with closed-form updates to solve the non-convex optimization problem with low complexity. Numerical results are provided to evaluate the performance of the proposed tri-HBF architecture in various setups. The results demonstrate that the proposed tri-HBF architecture can achieve significant improvement in energy efficiency (EE) compared to the conventional hybrid MIMO and DMA-only configurations, at the cost of minor degradations in sum rate and sensing mutual information.",
-    "published_date": "2026-09-17",
-    "updated_date": "2026-09-17",
+    "abstract": "While integrating uplink without disrupting the primary downlink remains a critical challenge for existing reflective communication systems, this paper proposes a non-orthogonal passive integrated sensing and communication (ISAC) mechanism termed Sensing-based Communication. Originating from and validated within an optical retro-reflective system, this mechanism possesses an underlying wave-agnostic architecture with the potential to be generalized across other physical modalities. It leverages incident downlink signals for parasitic modulation via passive tags. By relying solely on fundamental on-off keying (OOK) reflection, the tag unifies the reflective sensing channel and the uplink communication channel, and simultaneously achieves both sensing and duplex communication. Consequently, our approach introduces uplink capability without sacrificing the downlink data rate or consuming additional spectrum resources. At the receiver, we design a joint decoding architecture combining cross-correlation computation and successive interference cancelation (SIC) to fully exploit the degrees of freedom in broadband signals for multi-user interference suppression. We derive closed-form expressions for the interference and bit error rate (BER) assuming zero-mean Gaussian signals. Using an experimental testbed, we validate the pivotal theoretical finding, the scaling relationship of SINR with signal bandwidth and cross-correlation time--where linear regression yields a strong goodness-of-fit with $R^2 = 0.9688$. Furthermore, evaluations under noise-like orthogonal frequency division multiplexing (OFDM) waveforms exhibit high consistency between theoretical derivations and simulation data ($R^2 = 0.9372$, mean absolute percentage error, $\\text{MAPE} = 14\\%$), confirming the model's accuracy and waveform generalizability.",
+    "published_date": "2026-11-06",
+    "updated_date": "2026-11-06",
     "primary_category": "cs.IT",
     "categories": [
-      "cs.IT"
+      "cs.IT",
+      "eess.SP",
+      "eess.SY"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2609.20092v1",
-    "comment": "13 pages, journal extention of our previous conference work"
+    "pdf_url": "https://arxiv.org/pdf/2611.08809v1",
+    "comment": ""
   },
   {
-    "arxiv_id": "2609.22307",
-    "title": "Joint Beamforming Optimization and Dynamic Tracking in RIS-Enabled Secure ISAC Systems",
+    "arxiv_id": "2611.07577",
+    "title": "When Does Inter-BS Interference Hurt Sensing in ISAC? An Exact Fisher Information Analysis under Finite-Alphabet Interference",
     "authors": [
-      "Zhendong Li",
-      "Weichun Zhao",
-      "Zhou Su",
-      "Yan Yang",
-      "Xiaoyan Hu",
-      "Jiakang Zheng",
-      "Ying Wang",
-      "Wen Chen"
+      "Kawon Han",
+      "Kaitao Meng",
+      "Fan Liu",
+      "Christos Masouros"
     ],
-    "abstract": "This paper investigates a reconfigurable intelligent surface (RIS)-enabled secure integrated sensing and communication (ISAC) system, where the direct links between the base station (BS) and users are blocked, and the mobile eavesdropper is treated as the sensing target. The mobility of the eavesdropper induces time-varying wiretap channels, potentially compromising secure transmission when outdated eavesdropper information is used. To address this challenge, the BS dynamically tracks the eavesdropper over consecutive time slots and exploits the predicted state information to adapt its transmission strategy. A sum secrecy rate maximization problem is formulated by jointly optimizing the BS beamforming, artificial noise, and RIS reflection coefficients, subject to a constraint on the tracking error covariance to ensure the required sensing accuracy. To tackle the resulting nonconvex optimization problem with temporal coupling, an iterative algorithm integrating an extended Kalman filter (EKF) with an alternating optimization framework is developed. Specifically, the EKF recursively predicts and updates the eavesdropper's state, while the joint optimization problem is decomposed into four tractable subproblems that are solved iteratively. Simulation results demonstrate that the proposed algorithm achieves improved secrecy performance while effectively tracking the trajectory of the mobile eavesdropper, compared with benchmark schemes.",
-    "published_date": "2026-09-15",
-    "updated_date": "2026-10-18",
+    "abstract": "In networked integrated sensing and communication (ISAC), a base station (BS) performing sensing using its own downlink signals is subject to interference from the downlink transmissions of neighboring BSs. This paper investigates the impact of the signal constellation and waveform on the sensing performance in the presence of such inter-BS interference. For any linear receiver, we show that the mean-squared cross-ambiguity between two random ISAC signals is invariant to the modulation bases and constellations. We then derive the exact Fisher information under finite-alphabet interference with a flat-fading link, which equals the interference-free Fisher information scaled by $1-γ\\,\\mmse_{\\C}(γ)$, where $γ$ denotes the interference-to-noise ratio (INR) and $\\mmse_{\\C}$ is the minimum mean-square error (MMSE) in estimating an interfering data symbol from its noise-corrupted observation at the sensing receiver. Consequently, Gaussian interference is the worst case and corresponds to the CRB loss of the matched filtering, whereas finite-alphabet interference induces a non-monotonic CRB loss that peaks at intermediate INR and vanishes at high INR. The loss is waveform-independent for the flat-fading BS-BS link, and an expectation-maximization (EM) interference-cancellation receiver approaches the theoretical bound for delay estimation.",
+    "published_date": "2026-11-05",
+    "updated_date": "2026-11-05",
     "primary_category": "eess.SP",
     "categories": [
       "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2609.22307v2",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2609.14974",
-    "title": "Discrete Antenna Positioning and Beamforming Design for RIS-Assisted MA Secure ISAC Systems",
-    "authors": [
-      "Zhendong Li",
-      "Mingze Zhu",
-      "Zhou Su",
-      "Lin Chen",
-      "Kang Wei",
-      "Wen Fang",
-      "Ying Wang",
-      "Wen Chen"
-    ],
-    "abstract": "This paper investigates a reconfigurable intelligent surface (RIS)-assisted movable antenna (MA) secure integrated sensing and communication (ISAC) system. In this architecture, the RIS establishes indirect transmission links to provide communication services for multiple legitimate users, while the high spatial diversity gain of MA is leveraged to enhance system security. Then, we formulate an optimization problem to maximize the system total secrecy rate by jointly optimizing the MA position selection, active beamforming design for base station and passive beamforming design for RIS. The problem also accounts for practical constraints including transmit power budget, sensing beampattern mean square error (MSE), RIS unit-modulus constraint. However, it is challenging to solve this problem due to its non-convexity and strong coupling of the optimization variables. Consequently, we propose an alternating optimization (AO) framework, employing techniques including discrete binary particle swarm optimization (BPSO), successive convex approximation (SCA) and difference-of-convex (DC) programming to transform the optimization problem into convex subproblems. Based on the solution above, the convex sub-problems are solved iteratively until convergence is achieved. Numerical results demonstrate that the proposed algorithm outperforms other baseline algorithms in terms of secure communication performance.",
-    "published_date": "2026-09-14",
-    "updated_date": "2026-09-14",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2609.14974v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2609.14771",
-    "title": "A Novel Pulse Radar Framework for ISAC-FD-enabled URLLC Systems",
-    "authors": [
-      "Atefeh Rezaei",
-      "Ata Khalili",
-      "Falko Dressler",
-      "and Robert Schober"
-    ],
-    "abstract": "We propose a novel pulse radar framework for integrated sensing and communication (ISAC) systems supporting full-duplex (FD) ultra-reliable low-latency communication (URLLC). Motivated by the stringent delay and reliability requirements of sixth-generation (6G) URLLC services, our framework integrates pulse-based radar sensing with sporadic packet transmissions for URLLC users while accounting for residual self-interference (SI) inherent in FD systems. We adopt a time-structured approach in which the silent intervals of the radar pulse are opportunistically exploited for communication. A key focus is minimizing the total energy consumption of the base station, which is critical for sustainable radar-assisted wireless networks. To this end, we jointly optimize the sensing pulse width, beamforming vectors, and URLLC scheduling while ensuring communication and sensing quality-of-service (QoS) constraints. We formulate a non-convex mixed-integer optimization problem addressing sensing and communication requirements jointly. Sensing performance, quantified via the Cramer-Rao bound (CRB), is reformulated using the Schur complement. Finite blocklength capacity approximations capture the URLLC constraint, while probabilistic constraints are modeled using cumulative distribution functions. The original non-convex problem is decomposed into two sub-problems via an alternating optimization algorithm. Simulation results reveal important trade-offs between sensing time, energy consumption, and residual SI. Our proposed method improves system performance while explicitly accounting for SI, and demonstrates improved URLLC reliability with reduced energy consumption. The results show that proper design of the sensing duration and FD scheduling yields a flexible ISAC framework capable of robust operation even under strong interference.",
-    "published_date": "2026-09-13",
-    "updated_date": "2026-09-13",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2609.14771v1",
-    "comment": ""
+    "pdf_url": "https://arxiv.org/pdf/2611.07577v1",
+    "comment": "6 pages, 4 figures, submitted to IEEE possible publication"
   },
   {
     "arxiv_id": "2611.04592",
@@ -1956,14 +1989,14 @@
       "Lin Chen",
       "Wen Chen"
     ],
-    "abstract": "Dynamic environments pose fundamental challenges to integrated sensing and communication (ISAC), particularly due to severe Doppler effects, rapidly time-varying channels, and the intricate coupling between delay and Doppler shifts. Affine frequency-division multiplexing (AFDM), with its inherent capability of characterizing and separating delay and Doppler effects, has emerged as a promising waveform for dynamic ISAC. This article provides a comprehensive overview on AFDM-enabled ISAC in dynamic environments, covering its fundamental principles, distinctive advantages, representative application scenarios, and key enabling technologies. We first characterize the key features of ISAC in dynamic environments and introduce the fundamentals of AFDM, followed by an analysis of scenarios where AFDM can provide significant performance benefits. Then, several key enabling technologies for AFDM-based ISAC in dynamic environments are elaborated upon, accompanied by case studies on the critical aspects therein. Finally, open challenges and promising future research directions are discussed, aiming to provide a comprehensive reference for researchers and practitioners while inspiring further innovation in this emerging field.",
+    "abstract": "Dynamic environments pose fundamental challenges to integrated sensing and communication (ISAC), particularly due to severe Doppler effects, and rapidly time-varying channels. Affine frequency-division multiplexing (AFDM), with its inherent capability of characterizing and separating delay and Doppler effects, has emerged as a promising waveform. This article provides a comprehensive overview {of} AFDM-enabled ISAC in dynamic environments, covering its fundamental principles, distinctive advantages, representative application scenarios, and key enabling technologies. We first characterize the key features of ISAC in dynamic environments and introduce the fundamentals of AFDM, followed by an analysis of scenarios where AFDM can provide significant performance benefits. {We then discuss key enabling technologies for AFDM-based ISAC in dynamic environments and examine parameter estimation and predictive beam tracking in a vehicular case study.} Finally, open challenges and promising future research directions are discussed, aiming to provide a comprehensive reference for researchers and practitioners while inspiring further innovation in this emerging field.",
     "published_date": "2026-09-04",
-    "updated_date": "2026-09-04",
+    "updated_date": "2026-12-04",
     "primary_category": "eess.SP",
     "categories": [
       "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2609.04876v1",
+    "pdf_url": "https://arxiv.org/pdf/2609.04876v4",
     "comment": ""
   },
   {
@@ -2117,31 +2150,6 @@
     ],
     "pdf_url": "https://arxiv.org/pdf/2607.28756v1",
     "comment": "16 pages, 14 figures, 7 tables. Code and reproduction instructions available; see the Code Availability section. Code: https://doi.org/10.5281/zenodo.21708211 (v1.0-paper2)"
-  },
-  {
-    "arxiv_id": "2607.25354",
-    "title": "Covert Semantic Transmission in ISAC: Dual-Functional Waveform Design and Rectified Flow-Assisted Recovery",
-    "authors": [
-      "Yunfan Bai",
-      "Yuwen Qian",
-      "Cheng Zeng",
-      "Zhen Mei",
-      "Zhaohui Yang",
-      "Wei Zhu",
-      "Shuning Zhang",
-      "Feng Shu",
-      "Jun Li"
-    ],
-    "abstract": "Semantic integrated sensing and communication (ISAC) is envisioned as a promising paradigm for efficient and intelligent connectivity in future wireless networks. However, the open wireless channel exposes the dual-functional waveform to detection, which challenges the joint guarantee of covertness, sensing fidelity, and semantic accuracy. To address the challenge, we propose CoSMIC, a novel covertness-oriented semantic ISAC framework, where the sensing output is embedded into a dual-functional ISAC waveform through semantic modulation. Specifically, a semantic rotation coding scheme is established to map semantic latents onto the pairwise rotation and scaling of Gaussian reference sequences, which satisfies a derived closed-form covertness constraint by a differentiable budget projection. Moreover, the radar performance is analyzed to confirm an invariant matched-filter mainlobe response and a bounded output signal-to-interference-plus-noise ratio (SINR) under the semantic embedding. Subsequently, a reliability-guided rectified flow (RFlow) refiner is designed to effectively reconstruct high-fidelity semantic representations from coarse observations. Simulation results demonstrate that CoSMIC improves the semantic reconstruction quality by 18% over diffusion-based baseline schemes with substantially reduced inference latency under strict covertness constraints, which validates the applicability to practical ISAC scenarios. The source code and video demonstrations are available at https://github.com/LanceAnlan/CoSMIC-covertness-oriented-semantic-ISAC-framework.",
-    "published_date": "2026-07-28",
-    "updated_date": "2026-11-26",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP",
-      "cs.IT"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2607.25354v2",
-    "comment": "Under review at IEEE Transactions on Wireless Communications"
   },
   {
     "arxiv_id": "2610.41144",
@@ -2325,6 +2333,27 @@
     ],
     "pdf_url": "https://arxiv.org/pdf/2609.29846v1",
     "comment": "6 pages, 4 figures, submitted to the IEEE for possible publication"
+  },
+  {
+    "arxiv_id": "2609.20092",
+    "title": "Tri-Hybrid Beamforming Design for Large-Scale MIMO ISAC Systems",
+    "authors": [
+      "Tianyu Fang",
+      "Mengyuan Ma",
+      "Markku Juntti",
+      "Inkyu Lee",
+      "Joonhyuk Kang",
+      "Nhan Thanh Nguyen"
+    ],
+    "abstract": "Tri-hybrid multiple-input multiple-output (MIMO) architectures have been proposed as a promising solution for enabling energy-efficient communications systems in large-scale antenna arrays by replacing conventional antenna arrays in hybrid beamforming (HBF) systems with low-cost dynamic metasurface antennas (DMAs). In this work, we investigate beamforming design for integrated sensing and communications (ISAC) systems based on tri-HBF architectures, with the objective of jointly enhancing the communications sum rate and sensing sum mutual information. Specifically, we formulate a weighted multi-objective optimization problem that balances communications throughput and sensing mutual information, subject to a total transmit power consumption constraint and the physical limitations inherent to tri-HBF architectures. By exploiting the problem structure, we develop an efficient iterative algorithm with closed-form updates to solve the non-convex optimization problem with low complexity. Numerical results are provided to evaluate the performance of the proposed tri-HBF architecture in various setups. The results demonstrate that the proposed tri-HBF architecture can achieve significant improvement in energy efficiency (EE) compared to the conventional hybrid MIMO and DMA-only configurations, at the cost of minor degradations in sum rate and sensing mutual information.",
+    "published_date": "2026-09-17",
+    "updated_date": "2026-09-17",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2609.20092v1",
+    "comment": "13 pages, journal extention of our previous conference work"
   },
   {
     "arxiv_id": "2609.18467",
@@ -2671,106 +2700,23 @@
     "comment": ""
   },
   {
-    "arxiv_id": "2607.05119",
-    "title": "Multiuser MIMO-AFDM Beamforming for ISAC in Doubly Dispersive Channels",
+    "arxiv_id": "2611.19309",
+    "title": "Active-Element Configuration for Energy-Efficient Secure Near-Field ISAC With Hybrid RISs",
     "authors": [
-      "Rang Liu",
-      "Ming Li",
-      "A. Lee Swindlehurst",
-      "Norman Franchi",
-      "Robert Schober"
+      "Ling Zhuang",
+      "Ximing Xie",
+      "Fang Fang",
+      "Zhizhong Zhang"
     ],
-    "abstract": "Integrated sensing and communication (ISAC) in high-mobility channels requires waveform and beamforming designs that are robust to delay-Doppler dispersion. With this in mind, in this paper we study a monostatic multiuser multiple-input multiple-output (MIMO) affine frequency division multiplexing (AFDM) downlink system. We develop a discrete affine Fourier transform (DAFT)-domain model that preserves Doppler-induced inter-bin coupling and derive a data-aided delay-Doppler detector. The expected matched-bin detector signal-to-noise ratio (SNR) is shown to be proportional to a transmit-covariance beampattern, which leads to a detector-SNR-based sector-illumination constraint. The resulting sensing-constrained weighted sum-rate maximization problem is solved using a combined weighted minimum mean squared error (WMMSE) and majorization-minimization (MM) formulation. Simulations show that the proposed AFDM design outperforms its orthogonal frequency division multiplexing (OFDM) counterpart in terms of the rate-sensing tradeoff, robustness to Doppler, and delay-Doppler sensing quality.",
-    "published_date": "2026-07-06",
-    "updated_date": "2026-07-06",
+    "abstract": "Hybrid active-passive reconfigurable intelligent surfaces (HRISs) are promising for secure near-field integrated sensing and communication (ISAC) through selective signal amplification and spherical-wave beam focusing. However, fixed active-element layouts limit flexibility in exploiting element-dependent near-field channels while balancing secrecy performance, sensing accuracy, and circuit power consumption. This paper develops a joint active-element configuration and transmission design for a large-aperture HRIS-assisted system, where sensing targets act as potential eavesdroppers. The design adapts both the number and spatial distribution of active elements by exploiting near-field phase and attenuation variations. We establish a bidirectional signal and power model with full-aperture reflection and active-subset amplification for downlink signals and uplink echoes. Based on the derived three-dimensional localization Cramér-Rao bound, we formulate a mixed-integer non-convex secrecy energy efficiency (SEE) maximization problem under user-rate, localization, and power constraints. To solve this problem, we propose an alternating optimization framework combining successive convex approximation, a penalty convex-concave procedure, and full-aperture reweighted group-sparse selection. The selection method scores and ranks elements to generate binary candidate configurations without exhaustive search. After refining continuous HRIS variables for each candidate, we select the feasible configuration with the highest genuine SEE. Simulation results demonstrate higher SEE with lower base station transmit power than fixed-layout HRIS schemes and a fully passive RIS baseline.",
+    "published_date": "2026-11-14",
+    "updated_date": "2026-11-14",
     "primary_category": "eess.SP",
     "categories": [
       "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2607.05119v1",
-    "comment": "6 pages, 2 figures"
-  },
-  {
-    "arxiv_id": "2607.03224",
-    "title": "Sensing-Aided Channel Estimation for Near-Field MIMO ISAC Systems via Cross-Attention Transformer",
-    "authors": [
-      "Peihao Dong",
-      "Renbin Li",
-      "Shen Gao",
-      "Shuangshuang Li",
-      "Fuhui Zhou",
-      "Wei Xu",
-      "Qihui Wu"
-    ],
-    "abstract": "Near-field integrated sensing and communication (ISAC) can deliver the high spatial resolution and transmission capability with the shared spectrum and hardware. Due to the partial overlap between communication scatterers and radar targets, the sensing information can provide valuable priors to enhance the channel estimation while fusing the two heterogeneous modalities remain challenging. To address this problem, a Cross-Attention Transformer based Channel Estimation Neural Network (CAT-CENet) is developed, which includes a communication pilot branch generating the the Key and Value features and a sensing information branch generating the Query feature. By elaborating the three-module structure, CAT-CENet can focus on features of overlapped targets automatically without need of identifying them in advance. The modality contribution is theoretically analyzed based on the Shapley value to verify the cross-attention gain achieved by CAT-CENet. Simulation results show that CAT-CENet outperforms the state-of-the-art schemes, especially with the higher overlapping proportion, and is robust to the model pruning.",
-    "published_date": "2026-07-03",
-    "updated_date": "2026-07-03",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2607.03224v1",
-    "comment": "Accepted by IEEE Transactions on Vehicular Technology"
-  },
-  {
-    "arxiv_id": "2606.31301",
-    "title": "Fundamental Limits of Quantized MIMO ISAC under Gaussian Signaling",
-    "authors": [
-      "Hossein Atrsaei",
-      "Mireille Sarkiss",
-      "Michèle Wigger"
-    ],
-    "abstract": "We study a quantized multiple-input multiple-output (MIMO) integrated sensing and communication (ISAC) system in which the communication and sensing receivers each apply analog spatial combining followed by scalar subtractive dithered quantization. This quantization model leads to an additive effective-noise representation with non-Gaussian noise. We derive upper and lower bounds on the capacity of this channel. Numerical results show that these bounds are tight at low signal-to-noise ratios (SNR) and saturate at high SNR due to finite-resolution quantization. They also show that, despite the effective noise being non-Gaussian, independent and identically distributed (i.i.d.) isotropic Gaussian signaling achieves rates close to capacity. Focusing on i.i.d. Gaussian signaling, this paper also presents a closed-form expression for the linear minimum mean-squared error (LMMSE) achieved under a Kronecker sensing-channel model. Numerical results show that the LMMSE also saturates at high SNR, where the saturation level increases as the spatial combining ratio decreases, and for combining ratios below one, saturation occurs even without quantization.",
-    "published_date": "2026-06-30",
-    "updated_date": "2026-10-09",
-    "primary_category": "cs.IT",
-    "categories": [
-      "cs.IT",
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2606.31301v2",
+    "pdf_url": "https://arxiv.org/pdf/2611.19309v1",
     "comment": ""
-  },
-  {
-    "arxiv_id": "2606.23709",
-    "title": "Low-Complexity Hybrid Precoding for Cell-Free Massive MU-MIMO ISAC Systems",
-    "authors": [
-      "Jun Zhu",
-      "Yin Xu",
-      "Aimin Tang",
-      "Ruomeng Wang",
-      "Dazhi He",
-      "Yunfeng Guan",
-      "Wenjun Zhang"
-    ],
-    "abstract": "Integrated sensing and communication (ISAC) in cell-free (CF) massive multi-user multiple-input multiple-output (MU-MIMO) system is a promising architecture for high-rate communications and high-accuracy multi-target sensing. However, centralized coordination among distributed access points (APs) incurs substantial fronthaul overhead and computation complexity. This paper proposes a low-complexity hybrid precoding framework for CF massive MU-MIMO ISAC systems with partially-connected architectures at the APs. By applying hybrid architecture at the APs, the proposed framework converts the original high-dimensional channel information into a low-dimensional effective channel, enabling digital precoding over the compressed channel domain and thereby substantially reducing both fronthaul overhead and baseband computational complexity. We formulate the joint hybrid precoding design as an ergodic sum-rate (ESR) maximization problem with position error bound (PEB) constraints to ensure multi-target sensing accuracy. An efficient alternating optimization (AO)-based solver is then developed, where the PEB constraint is reformulated into tractable convex constraints, while the digital-domain optimization is carried out over the reduced-dimensional effective channel and the analog precoding is refined on the constant-modulus manifold. For dynamic user topology, we further propose multi-branch (MB) rate-splitting (RS) minimum mean-square-error Tomlinson-Harashima precoding (MMSE-THP) update algorithm that combines multi-branch ordering with recursive MMSE-THP matrix updates, enabling common and private digital precodings to be refreshed without repeated full matrix recomputation. Simulation results demonstrate that the proposed scheme achieves high ESR and accurate multi-target sensing while reducing computational complexity by 87.02\\% compared with conventional baselines.",
-    "published_date": "2026-06-15",
-    "updated_date": "2026-06-15",
-    "primary_category": "cs.IT",
-    "categories": [
-      "cs.IT",
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2606.23709v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2606.14400",
-    "title": "Noncoherent ISAC over Block-Fading Channels: Asymptotic Performance Analysis",
-    "authors": [
-      "Hao Yang",
-      "Kai Wan",
-      "Giuseppe Caire"
-    ],
-    "abstract": "This paper investigates the fundamental limits and optimal signal distribution design for Integrated Sensing and Communication (ISAC) systems operating under strictly noncoherent conditions. Unlike conventional coherent frameworks that rely on perfect channel state information, we consider a block-fading MIMO channel where the channel realizations are unknown to both the transmitter and the receiver. We adopt a realization-wise perspective to characterize the noncoherent performance tradeoff across different signal-to-noise ratio (SNR) regimes. In the high-SNR regime, we derive a lower bound for the noncoherent mutual information and define a metric, termed sensing-induced rate loss, to quantify the communication penalty incurred by sensing-oriented beamforming. We then employ a projected gradient algorithm to optimize the spatial power allocation, balancing the conflict between the unitary space-time modulation-based structure for communication and the task-oriented spatial power allocation for sensing. Conversely, in the low-SNR regime, we perform a first-order asymptotic analysis of the ergodic minimum mean squared error (EMMSE). Our theoretical derivation reveals a fundamental synergy: the sensing-optimal strategy collapses to a rank-one transmission along the dominant eigenvector of the target response, which incurs no first-order communication loss in the low-SNR regime. This result demonstrates that the conflicting tradeoff observed at high SNR vanishes asymptotically at low SNR, enabling perfect alignment between sensing and communication objectives.",
-    "published_date": "2026-06-12",
-    "updated_date": "2026-06-12",
-    "primary_category": "cs.IT",
-    "categories": [
-      "cs.IT"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2606.14400v1",
-    "comment": "Accepted for presentation at the 2026 IEEE International Symposium on Information Theory (ISIT)"
   },
   {
     "arxiv_id": "2611.01881",
@@ -2911,6 +2857,73 @@
       "eess.SY"
     ],
     "pdf_url": "https://arxiv.org/pdf/2610.15072v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2610.00216",
+    "title": "RIS-Assisted Secure ISAC: Fundamentals, Applications, and Future Directions",
+    "authors": [
+      "Zhendong Li",
+      "Jinyuan Huang",
+      "Weichun Zhao",
+      "Zhou Su",
+      "Enyu Shi",
+      "Wen Chen"
+    ],
+    "abstract": "Integrated sensing and communication (ISAC) is a key enabler for sixth-generation (6G) networks, yet its broadcast nature exposes transmissions to eavesdropping, especially under direct-link blockages. Passive reconfigurable intelligent surfaces (RISs) offer a promising physical-layer defense by reconstructing controllable virtual line-of-sight links. This article provides a design-oriented overview of passive RIS-assisted secure ISAC systems. We first outline hardware principles, cooperative architectures, and deployment topologies, followed by an analysis of synergetic gains, practical trade-offs, and representative 6G applications. We then detail key enabling technologies centered on a sensing-driven security loop, including cascaded channel estimation, decoupled active-passive beamforming, and predictive handover. A numerical case study under complete blockage quantifies the secrecy rate gains and signal-artificial noise decoupling achieved via sensing-assisted tracking. Finally, we highlight open challenges and future research directions toward practical deployment.",
+    "published_date": "2026-09-22",
+    "updated_date": "2026-12-03",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2610.00216v2",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2609.22307",
+    "title": "Joint Beamforming Optimization and Dynamic Tracking in RIS-Enabled Secure ISAC Systems",
+    "authors": [
+      "Zhendong Li",
+      "Weichun Zhao",
+      "Zhou Su",
+      "Yan Yang",
+      "Xiaoyan Hu",
+      "Jiakang Zheng",
+      "Ying Wang",
+      "Wen Chen"
+    ],
+    "abstract": "This paper investigates a reconfigurable intelligent surface (RIS)-enabled secure integrated sensing and communication (ISAC) system, where the direct links between the base station (BS) and users are blocked, and the mobile eavesdropper is treated as the sensing target. The mobility of the eavesdropper induces time-varying wiretap channels, potentially compromising secure transmission when outdated eavesdropper information is used. To address this challenge, the BS dynamically tracks the eavesdropper over consecutive time slots and exploits the predicted state information to adapt its transmission strategy. A sum secrecy rate maximization problem is formulated by jointly optimizing the BS beamforming, artificial noise, and RIS reflection coefficients, subject to a constraint on the tracking error covariance to ensure the required sensing accuracy. To tackle the resulting nonconvex optimization problem with temporal coupling, an iterative algorithm integrating an extended Kalman filter (EKF) with an alternating optimization framework is developed. Specifically, the EKF recursively predicts and updates the eavesdropper's state, while the joint optimization problem is decomposed into four tractable subproblems that are solved iteratively. Simulation results demonstrate that the proposed algorithm achieves improved secrecy performance while effectively tracking the trajectory of the mobile eavesdropper, compared with benchmark schemes.",
+    "published_date": "2026-09-15",
+    "updated_date": "2026-10-18",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2609.22307v2",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2609.14974",
+    "title": "Discrete Antenna Positioning and Beamforming Design for RIS-Assisted MA Secure ISAC Systems",
+    "authors": [
+      "Zhendong Li",
+      "Mingze Zhu",
+      "Zhou Su",
+      "Lin Chen",
+      "Kang Wei",
+      "Wen Fang",
+      "Ying Wang",
+      "Wen Chen"
+    ],
+    "abstract": "This paper investigates a reconfigurable intelligent surface (RIS)-assisted movable antenna (MA) secure integrated sensing and communication (ISAC) system. In this architecture, the RIS establishes indirect transmission links to provide communication services for multiple legitimate users, while the high spatial diversity gain of MA is leveraged to enhance system security. Then, we formulate an optimization problem to maximize the system total secrecy rate by jointly optimizing the MA position selection, active beamforming design for base station and passive beamforming design for RIS. The problem also accounts for practical constraints including transmit power budget, sensing beampattern mean square error (MSE), RIS unit-modulus constraint. However, it is challenging to solve this problem due to its non-convexity and strong coupling of the optimization variables. Consequently, we propose an alternating optimization (AO) framework, employing techniques including discrete binary particle swarm optimization (BPSO), successive convex approximation (SCA) and difference-of-convex (DC) programming to transform the optimization problem into convex subproblems. Based on the solution above, the convex sub-problems are solved iteratively until convergence is achieved. Numerical results demonstrate that the proposed algorithm outperforms other baseline algorithms in terms of secure communication performance.",
+    "published_date": "2026-09-14",
+    "updated_date": "2026-09-14",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2609.14974v1",
     "comment": ""
   },
   {
@@ -3405,26 +3418,6 @@
     "comment": ""
   },
   {
-    "arxiv_id": "2603.07719",
-    "title": "Secure and Robust Beamforming Design for STAR-RIS-aided MU-MIMO ISAC Systems",
-    "authors": [
-      "Rakesh Ranjan",
-      "Anshu Mukherjee",
-      "Manjesh K. Hanawal",
-      "Keshav Singh",
-      "Ioannis Krikidis"
-    ],
-    "abstract": "Simultaneous transmitting and reflecting reconfigurable intelligent surfaces (STAR-RIS) offer a transformative approach for integrated sensing and communication (ISAC) systems, particularly for enhancing physical layer security (PLS). This paper investigates a robust, secure downlink transmission framework for a STAR-RIS empowered multi-user (MU) multiple-input multiple-output (MU-MIMO) system, where a multi-antenna dual-function radar and communication base station (DFRC-BS) that simultaneously transmits confidential messages to multiple intended users (IUs) and performs target sensing in the presence of malicious eavesdroppers. To optimize system security, we formulate a worst-case robust beamforming problem to maximize the secrecy rate. This formulation jointly designs the active transmit beamforming at the BS and the passive reflection, transmission coefficients at the STAR-RIS, adheres to transmit power budgets, user quality-of-service (QoS) thresholds, sensing signal-to-interference-plus-noise ratio (SINR) requirements, maximum tolerable eavesdropping leakage, and practical phase shifts constraints. To efficiently tackle the formulated problem, we develop an alternating optimization (AO) algorithm. Specifically, the S-procedure is employed to solve semi-infinite channel uncertainty constraints, while semidefinite relaxation (SDR) and penalty convex-concave programming (CCP) are applied to obtain tractable suboptimal solutions. Extensive simulation results validate the efficacy of the proposed framework and demonstrate significant improvement in spectral efficiency compared to conventional reflecting-only RIS (R-RIS) systems under stringent sensing conditions.",
-    "published_date": "2026-03-08",
-    "updated_date": "2026-03-08",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2603.07719v1",
-    "comment": ""
-  },
-  {
     "arxiv_id": "2611.01400",
     "title": "RadPose: ISAC-based RF 3D Human Pose Estimation",
     "authors": [
@@ -3443,6 +3436,25 @@
     ],
     "pdf_url": "https://arxiv.org/pdf/2611.01400v1",
     "comment": "Accepted to WACV 2027"
+  },
+  {
+    "arxiv_id": "2609.14771",
+    "title": "A Novel Pulse Radar Framework for ISAC-FD-enabled URLLC Systems",
+    "authors": [
+      "Atefeh Rezaei",
+      "Ata Khalili",
+      "Falko Dressler",
+      "and Robert Schober"
+    ],
+    "abstract": "We propose a novel pulse radar framework for integrated sensing and communication (ISAC) systems supporting full-duplex (FD) ultra-reliable low-latency communication (URLLC). Motivated by the stringent delay and reliability requirements of sixth-generation (6G) URLLC services, our framework integrates pulse-based radar sensing with sporadic packet transmissions for URLLC users while accounting for residual self-interference (SI) inherent in FD systems. We adopt a time-structured approach in which the silent intervals of the radar pulse are opportunistically exploited for communication. A key focus is minimizing the total energy consumption of the base station, which is critical for sustainable radar-assisted wireless networks. To this end, we jointly optimize the sensing pulse width, beamforming vectors, and URLLC scheduling while ensuring communication and sensing quality-of-service (QoS) constraints. We formulate a non-convex mixed-integer optimization problem addressing sensing and communication requirements jointly. Sensing performance, quantified via the Cramer-Rao bound (CRB), is reformulated using the Schur complement. Finite blocklength capacity approximations capture the URLLC constraint, while probabilistic constraints are modeled using cumulative distribution functions. The original non-convex problem is decomposed into two sub-problems via an alternating optimization algorithm. Simulation results reveal important trade-offs between sensing time, energy consumption, and residual SI. Our proposed method improves system performance while explicitly accounting for SI, and demonstrates improved URLLC reliability with reduced energy consumption. The results show that proper design of the sensing duration and FD scheduling yields a flexible ISAC framework capable of robust operation even under strong interference.",
+    "published_date": "2026-09-13",
+    "updated_date": "2026-09-13",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2609.14771v1",
+    "comment": ""
   },
   {
     "arxiv_id": "2609.14459",
@@ -4322,6 +4334,25 @@
     "comment": ""
   },
   {
+    "arxiv_id": "2611.18196",
+    "title": "Movable Antenna-Aided ISAC: A Time- and Frequency-Division Framework",
+    "authors": [
+      "Yuyan Zhou",
+      "Haocheng Hua",
+      "Jie Xu",
+      "Rui Zhang"
+    ],
+    "abstract": "This paper investigates movable-antenna (MA)-enhanced integrated sensing and communication (ISAC) under time division duplex (TDD) and frequency division duplex (FDD) protocols, where sensing and communications occupy orthogonal time and frequency resources, respectively. A wideband target-position Cramér-Rao bound (CRB) is derived under a pulse-radar framework with pulse compression, incorporating delay and angle estimation error bounds in Cartesian coordinates. Both bounds depend on sensing power; the delay bound also depends on sensing bandwidth, while the angle bound depends on the effective aperture determined by the antenna position vector (APV). A worst-case position CRB over a prescribed target region ensures robust sensing performance. For multiuser downlink communication, joint APV and resource-allocation problems are formulated for TDD and FDD to maximize the minimum achievable user rate subject to the sensing requirement. An alternating optimization algorithm is developed for FDD, while TDD is addressed by searching over feasible sensing pulse numbers combined with APV optimization. Representative scenarios clarify how MA improves channel orthogonality and enlarges the sensing aperture, and how these effects shape the TDD/FDD rate comparison. Numerical results show that APV optimization enlarges the communication-sensing tradeoff region over fixed-position antenna benchmarks. The optimized configurations exhibit distinct tendencies: TDD favors a larger antenna position variance, whereas FDD favors better channel orthogonality among users.",
+    "published_date": "2026-11-13",
+    "updated_date": "2026-11-13",
+    "primary_category": "cs.IT",
+    "categories": [
+      "cs.IT"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.18196v1",
+    "comment": "13 pages, 9 figures, 1 table"
+  },
+  {
     "arxiv_id": "2610.23381",
     "title": "Joint Subcarrier and Power Allocation for Localization-Oriented Multi-Carrier Underwater ISAC Systems",
     "authors": [
@@ -4983,25 +5014,6 @@
     "comment": "Corrected typos. Added support information"
   },
   {
-    "arxiv_id": "2507.18764",
-    "title": "Max-Min Fairness-Oriented Beamforming Design in HAPS-Enabled ISAC for 6G Networks",
-    "authors": [
-      "Parisa Kanani",
-      "Mohammad Javad Omidi",
-      "Mahmoud Modarres-Hashemi",
-      "Halim Yanikomeroglu"
-    ],
-    "abstract": "This paper presents a high-altitude platform station (HAPS)-enabled integrated sensing and communication (ISAC) system designed for sixth-generation (6G) networks. Positioned in the stratosphere, HAPS serves as a super-macro base station, leveraging advanced beamforming techniques to enable communication and sensing simultaneously. This research addresses the need for equitable service distribution in 6G networks by focusing on fairness within the HAPS-ISAC system. It tackles a non-convex optimization problem that balances sensing beampattern gain and signal-to-interference-plus-noise ratio (SINR) requirements among communication users (CUs) using a max-min fairness approach while adhering to power constraints. The proposed HAPS-ISAC framework ensures efficient resource allocation, reliable coverage, and improved sensing accuracy. Simulation results validate the potential of HAPS-ISAC as a pivotal enabler for 6G networks and integrated communication-sensing systems.",
-    "published_date": "2025-07-24",
-    "updated_date": "2025-07-24",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2507.18764v1",
-    "comment": ""
-  },
-  {
     "arxiv_id": "2610.40107",
     "title": "AFDM-ISAC Design Amalgamating FMCW Radar and Carrier Aggregation",
     "authors": [
@@ -5231,6 +5243,28 @@
     ],
     "pdf_url": "https://arxiv.org/pdf/2607.11955v2",
     "comment": "This work is accepted to the 2026 IEEE Integrated Sensing and Communication Conference (ISAC)"
+  },
+  {
+    "arxiv_id": "2607.03224",
+    "title": "Sensing-Aided Channel Estimation for Near-Field MIMO ISAC Systems via Cross-Attention Transformer",
+    "authors": [
+      "Peihao Dong",
+      "Renbin Li",
+      "Shen Gao",
+      "Shuangshuang Li",
+      "Fuhui Zhou",
+      "Wei Xu",
+      "Qihui Wu"
+    ],
+    "abstract": "Near-field integrated sensing and communication (ISAC) can deliver the high spatial resolution and transmission capability with the shared spectrum and hardware. Due to the partial overlap between communication scatterers and radar targets, the sensing information can provide valuable priors to enhance the channel estimation while fusing the two heterogeneous modalities remain challenging. To address this problem, a Cross-Attention Transformer based Channel Estimation Neural Network (CAT-CENet) is developed, which includes a communication pilot branch generating the the Key and Value features and a sensing information branch generating the Query feature. By elaborating the three-module structure, CAT-CENet can focus on features of overlapped targets automatically without need of identifying them in advance. The modality contribution is theoretically analyzed based on the Shapley value to verify the cross-attention gain achieved by CAT-CENet. Simulation results show that CAT-CENet outperforms the state-of-the-art schemes, especially with the higher overlapping proportion, and is robust to the model pruning.",
+    "published_date": "2026-07-03",
+    "updated_date": "2026-07-03",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2607.03224v1",
+    "comment": "Accepted by IEEE Transactions on Vehicular Technology"
   },
   {
     "arxiv_id": "2606.20011",
@@ -5698,68 +5732,41 @@
     "comment": ""
   },
   {
-    "arxiv_id": "2509.25750",
-    "title": "Coordinated FMCW and OFDM for Integrated Sensing and Communication",
+    "arxiv_id": "2611.12166",
+    "title": "Joint Power and Adaptive-Constellation Optimization for OFDM-ISAC Systems",
     "authors": [
-      "Yuhong Wang",
-      "Yonghong Zeng",
-      "Sumei Sun",
-      "Xiaojuan Zhang"
+      "Benedikt Geiger",
+      "Linus Hampel",
+      "Laurent Schmalen"
     ],
-    "abstract": "We propose a coordinated FMCW-OFDM (Co-FMCW-OFDM) system that enables integrated sensing and communication (ISAC) by allowing sensing and communication to share the same RF front end, antennas, and spectral resources. In the proposed ISAC system, the FMCW signal is superimposed on the OFDM signal and serves dual purposes: facilitating bistatic sensing and enabling channel estimation at the receiver end. Based on proposed Co-FMCW-OFDM waveform, we propose two efficient sensing algorithms-fast cyclic correlation radar (FCCR) and digital mixing and down-sampling (DMD)- which significantly reduce system complexity while accurately estimating target range and velocity. We consider a realistic channel model where delays can take any value, not just integer multiples of the sampling period. This leads to a significantly larger number of effective paths compared to the actual number of targets, which makes the sensing, channel estimation, and interference cancellation more challenging. Leveraging the sensing results, we develop a sensing-aided effective channel estimation method which effectively reconstructs the channel under arbitrary delay condition based on successive interference cancellation and propose an interference cancellation scheme that removes the FMCW signal before the OFDM demodulation. Simulation results demonstrate that the proposed system achieves superior sensing accuracy, improved channel estimation, and lower bit error rate (BER) compared to conventional OFDM systems with embedded pilots. The proposed scheme demonstrates superior BER performance in comparison to the conventional OFDM-plus-FMCW approach.",
-    "published_date": "2025-09-30",
-    "updated_date": "2025-09-30",
-    "primary_category": "cs.IT",
-    "categories": [
-      "cs.IT"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2509.25750v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2509.19335",
-    "title": "CSIYOLO: An Intelligent CSI-based Scatter Sensing Framework for Integrated Sensing and Communication Systems",
-    "authors": [
-      "Xudong Zhang",
-      "Jingbo Tan",
-      "Zhizhen Ren",
-      "Jintao Wang",
-      "Yihua Ma",
-      "Jian Song"
-    ],
-    "abstract": "ISAC is regarded as a promising technology for next-generation communication systems, enabling simultaneous data transmission and target sensing. Among various tasks in ISAC, scatter sensing plays a crucial role in exploiting the full potential of ISAC and supporting applications such as autonomous driving and low-altitude economy. However, most existing methods rely on either waveform and hardware modifications or traditional signal processing schemes, leading to poor compatibility with current communication systems and limited sensing accuracy. To address these challenges, we propose CSIYOLO, a framework that performs scatter localization only using estimated CSI from a single base station-user equipment pair. This framework comprises two main components: anchor-based scatter parameter detection and CSI-based scatter localization. First, by formulating scatter parameter extraction as an image detection problem, we propose an anchor-based scatter parameter detection method inspired by You Only Look Once architectures. After that, a CSI-based localization algorithm is derived to determine scatter locations with extracted parameters. Moreover, to improve localization accuracy and implementation efficiency, we design an extendable network structure with task-oriented optimizations, enabling multi-scale anchor detection and better adaptation to CSI characteristics. A noise injection training strategy is further designed to enhance robustness against channel estimation errors. Since the proposed framework operates solely on estimated CSI without modifying waveforms or signal processing pipelines, it can be seamlessly integrated into existing communication systems as a plugin. Experiments show that our proposed method can significantly outperform existing methods in scatter localization accuracy with relatively low complexities under varying numbers of scatters and estimation errors.",
-    "published_date": "2025-09-15",
-    "updated_date": "2025-09-15",
+    "abstract": "Next-generation wireless systems are expected to support integrated sensing and communications (ISAC). However, sensing imposes different requirements on the power allocation (PA) and the modulation format than communications, leading to a fundamental trade-off in frequency-selective channels. In this paper, we jointly optimize the PA and modulation format for orthogonal frequency division multiplexing (OFDM)-based ISAC systems, considering both target detection and tracking. We first derive an upper bound on the mutual information to predict the communication performance for power-constellation allocation. We then use an autoencoder (AE) to learn a family of finite constellations that realizes the allocation under different sensing constraints without retraining. The results show that tracking alleviates the sensing & communications (S&C) tradeoff compared with initial detection, and that the PA and the modulation dominate the S&C trade-off at low and high signal-to-noise ratios (SNRs), respectively. At intermediate SNR, the proposed joint optimization significantly outperforms individual optimizations, while the pretrained adaptive constellation family almost fully realizes the predicted allocation gains.",
+    "published_date": "2026-11-09",
+    "updated_date": "2026-11-09",
     "primary_category": "eess.SP",
     "categories": [
-      "eess.SP",
-      "cs.AI"
+      "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2509.19335v1",
-    "comment": "13 pages, 16 figures, 3 tables. This work has been submitted to the IEEE for possible publication"
+    "pdf_url": "https://arxiv.org/pdf/2611.12166v1",
+    "comment": "Accepted at 1st IEEE Conference on Integrated Sensing and Communications (ISAC), Lisbon, Portugal, Nov. 2026"
   },
   {
-    "arxiv_id": "2509.06968",
-    "title": "Deep Learning-based Techniques for Integrated Sensing and Communication Systems: State-of-the-Art, Challenges, and Opportunities",
+    "arxiv_id": "2611.12082",
+    "title": "Prospective Importance-based Cognitive Pilot Design for Semantic Sensing in ISAC Systems",
     "authors": [
-      "Murat Temiz",
-      "Yongwei Zhang",
-      "Yanwei Fu",
-      "Chi Zhang",
-      "Chenfeng Meng",
-      "Orhan Kaplan",
-      "Christos Masouros"
+      "Guanping Shang",
+      "Anzheng Tang",
+      "Zeyan Zhuang",
+      "Shenghui Song"
     ],
-    "abstract": "This article comprehensively reviews recent developments and research on deep learning-based (DL-based) techniques for integrated sensing and communication (ISAC) systems. ISAC, which combines sensing and communication functionalities, is regarded as a key enabler for 6G and beyond networks, as many emerging applications, such as vehicular networks and industrial robotics, necessitate both sensing and communication capabilities for effective operation. A unified platform that provides both functions can reduce hardware complexity, alleviate frequency spectrum congestion, and improve energy efficiency. However, integrating these functionalities on the same hardware requires highly optimized signal processing and system design, introducing significant computational complexity when relying on conventional iterative or optimization-based techniques. As an alternative to conventional techniques, DL-based techniques offer efficient and near-optimal solutions with reduced computational complexity. Hence, such techniques are well-suited for operating under limited computational resources and low latency requirements in real-time systems. DL-based techniques can swiftly and effectively yield near-optimal solutions for a wide range of sophisticated ISAC-related tasks, including waveform design, channel estimation, sensing signal processing, data demodulation, and interference mitigation. Therefore, motivated by these advantages, recent studies have proposed various DL-based approaches for ISAC system design. After briefly introducing DL architectures and ISAC fundamentals, this survey presents a comprehensive and categorized review of state-of-the-art DL-based techniques for ISAC, highlights their key advantages and major challenges, and outlines potential directions for future research.",
-    "published_date": "2025-08-23",
-    "updated_date": "2025-08-23",
+    "abstract": "Semantic sensing enables integrated sensing and communication (ISAC) systems to acquire environmental information relevant to downstream tasks. However, existing pilot design methods either rely on static pilot configurations or learn end-to-end pilot selection policies, without explicitly evaluating the semantic contribution of candidate pilot locations. In this work, we propose a cognitive semantic sensing framework for human activity recognition in orthogonal frequency division multiplexing (OFDM)-ISAC systems. Rather than directly learning a high-dimensional mapping from observations to pilot locations, we introduce a semantic importance weight (SIW) to measure the semantic contribution of each candidate pilot location. Leveraging the information bottleneck (IB) principle and the mutual information-minimum mean-square error (I-MMSE) relationship, SIW assigns high values to future time-frequency (TF) channel coefficients that are both difficult to infer from the preceding observations and valuable for downstream inference. To efficiently obtain the SIW, we further develop a conditional diffusion model that predicts the corresponding uncertainty through denoising covariance estimation. Experiments on a real-world Wi-Fi sensing dataset show that the proposed method consistently outperforms baselines across different signal-to-noise ratios (SNRs) and pilot budgets.",
+    "published_date": "2026-11-09",
+    "updated_date": "2026-11-09",
     "primary_category": "eess.SP",
     "categories": [
-      "eess.SP",
-      "cs.AI"
+      "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2509.06968v1",
-    "comment": "35 Pages, 13 Figures, 11 Tables, corrected version of the published journal article in IEEE Open Journal of the Communications Society"
+    "pdf_url": "https://arxiv.org/pdf/2611.12082v1",
+    "comment": "The paper has been submitted to the 2027 WCNC conference"
   },
   {
     "arxiv_id": "2611.02783",
@@ -6093,25 +6100,6 @@
     ],
     "pdf_url": "https://arxiv.org/pdf/2608.10467v1",
     "comment": ""
-  },
-  {
-    "arxiv_id": "2608.14674",
-    "title": "A Computationally Efficient Joint Maximum Likelihood Estimator for Passive Localization in OFDM Distributed Antenna Systems with Pilots and Unknown Data Payloads",
-    "authors": [
-      "Mathieu Reniers",
-      "Martin Willame",
-      "Jérôme Louveaux",
-      "Luc Vandendorpe"
-    ],
-    "abstract": "Communication-centric Integrated Sensing and Communications (ISAC) is a promising paradigm for sixth-generation (6G) wireless systems, enabling new sensing services by leveraging the already-deployed communication infrastructure. Communication signals typically comprise both known deterministic pilot sequences and unknown random data payloads. For localization and sensing tasks, the prevailing approach in multistatic and distributed ISAC systems relies exclusively on pilot symbols, entirely overlooking the positioning information carried by data payloads, which constitute the majority of each transmitted frame. Alternatively, Decision-Directed (DD) approaches treat data estimates as additional pilots, inherently limiting localization performance to that of the underlying communication system, while Non-Data-Aided (NDA) methods from the literature require prior knowledge of the data symbol distribution and incur a computational cost that grows with constellation size. In this paper, we derive a Joint Maximum Likelihood (JML) estimator that jointly exploits pilot and data symbols for localization without requiring data decoding, in a passive scenario where a distributed sensing receiver localizes a User Equipment (UE) by exploiting its Orthogonal Frequency-Division Multiplexing (OFDM) communication signal as a signal of opportunity. The optimal solution is derived and shown to be computationally intractable for typical 6G parameters. Two tractable approximations are then proposed, achieving localization performance superior to DD baselines at comparable computational complexity, while remaining constellation-agnostic and yielding substantially lower computational requirements than existing NDA approaches. Furthermore, the proposed estimators are shown to admit a geometric interpretation, providing insight into their intrinsic localization behavior.",
-    "published_date": "2026-08-03",
-    "updated_date": "2026-08-03",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2608.14674v1",
-    "comment": "17 pages, 13 figures"
   },
   {
     "arxiv_id": "2611.05052",
@@ -6486,23 +6474,84 @@
     "comment": ""
   },
   {
-    "arxiv_id": "2605.17612",
-    "title": "DFT-s-OFDM with Chirping for Integrated Sensing and Communications in 6G and Beyond",
+    "arxiv_id": "2611.16624",
+    "title": "Certified Dynamic Subspace Optimization for Bayesian ISAC Design",
     "authors": [
-      "Yujie Liu",
-      "Yong Liang Guan",
-      "David González G.",
-      "Halim Yanikomeroglu"
+      "Zongyao Zhao",
+      "Cheng-Jie Zhao",
+      "Zhaolin Wang",
+      "Qingjiang Shi",
+      "Yuanwei Liu"
     ],
-    "abstract": "The sixth generation (6G) of mobile communications and beyond is expected to enable advanced functionalities, such as integrated sensing and communication (ISAC), while involving diverse terminal/user equipment types from terrestrial to non-terrestrial networks. As waveforms are acknowledged as a fundamental technology driving 6G and beyond, this article presents a contribution in this technical domain. First, it provides an overview of several standardized communication waveforms, as well as chirp-based waveforms for radar sensing and Internet of Things (IoT) applications. This article then presents single-carrier chirping waveform: discrete Fourier transform spread orthogonal frequency division multiplexing (DFT-s-OFDM) with chirping. Its fundamental principles, key properties, performances, and advantages are examined from both communication and sensing perspectives. Finally, several future research directions are outlined to further explore its potential and opportunities for ISAC.",
-    "published_date": "2026-05-12",
-    "updated_date": "2026-05-12",
+    "abstract": "Full-space covariance optimization is costly in large-array Bayesian integrated sensing and communication (ISAC). A fixed transmit subspace can reduce this cost, but the resulting optimality loss depends on the posterior distribution. In this paper, a certified dynamic subspace method is developed for angle Bayesian Cramér-Rao bound (BCRB) minimization under joint angle and complex-gain uncertainty. For uniform linear arrays, exact response preservation over a nondegenerate posterior angular interval requires the full antenna space. Subspace sufficiency is therefore assessed through full-space objective-gap bounds. A communication-feasible basis is initialized from the user-channel span and local BCRB sensitivity. Restricted semidefinite programs are then solved. Primal restoration and dual repair yield gap bounds that remain valid after lossless user-beam recovery. When an accurate restricted solve does not certify the requested tolerance, the basis is expanded using a direction identified from the covariance dual slacks. Under a strict communication-power margin, joint uniqueness of the restricted optimal dual multipliers is established. With exact restricted solves, this uniqueness guarantees strict BCRB improvement after certificate-driven expansion. Numerical results validate the bounds against full-space references for the sampled problems. Compared with a fixed Fisher ordering, the proposed method can reach the same certificate target with fewer dimensions. On large arrays, total runtime is reduced relative to the full-space and factorized baselines at matched certificate targets.",
+    "published_date": "2026-11-12",
+    "updated_date": "2026-11-12",
     "primary_category": "eess.SP",
     "categories": [
       "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2605.17612v1",
-    "comment": "8 pages, 6 figures. This paper has been accepted for publication by IEEE Communications Magazine"
+    "pdf_url": "https://arxiv.org/pdf/2611.16624v1",
+    "comment": "19 pages, 10 figures, submitted to IEEE journal"
+  },
+  {
+    "arxiv_id": "2611.14250",
+    "title": "CFAR Detection on Non-Coherently Integrated Angular Maps for mmWave Radio SLAM",
+    "authors": [
+      "Paolo Tosi",
+      "Ossi Kaltiokallio",
+      "Marcus Henninger",
+      "Silvio Mandelli",
+      "Mikko Valkama"
+    ],
+    "abstract": "Reliable multipath detection is essential for millimeter-wave simultaneous localization and mapping (SLAM), where propagation paths reflecting off the environment provide geometric constraints beyond the dominant line-of-sight component. This paper develops constant false alarm rate (CFAR)-based detectors for beam-swept bistatic integrated sensing and communications (ISAC). Starting from conventional CFAR on the I/Q datacube, we derive a modified detector for non-coherently integrated angular power maps, where the post-integration noise statistics differ from those assumed by standard cell-averaging CFAR. To improve practicality, we introduce a multi-cell cell-under-test formulation and a plus-shaped training window that reduces computational cost while accounting for sidelobe structure. The proposed methods are evaluated on experimental 60 GHz indoor measurements using a snapshot-SLAM estimator. Compared with a singular value decomposition (SVD)-based detector, the proposed CFAR approaches reduce the overall positioning RMSE from 0.30 m to 0.24-0.26 m, with the largest improvement in non-line-of-sight snapshots. The multi-cell non-coherent detector further lowers the computational complexity without degrading positioning accuracy, demonstrating its suitability for practical multipath radio-SLAM.",
+    "published_date": "2026-11-10",
+    "updated_date": "2026-11-10",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.14250v1",
+    "comment": "6 pages, 4 figures, 1 table. This work has been submitted to the IEEE for possible publication"
+  },
+  {
+    "arxiv_id": "2611.11956",
+    "title": "Bistatic UAV-Based 3D SAR Imaging Using Integrated Sensing and Communications Transceivers",
+    "authors": [
+      "Akanksha Sneh",
+      "Krishna Ayyagari",
+      "Vivaswan Nawani",
+      "Shobha Sundar Ram"
+    ],
+    "abstract": "Integrated sensing and communication (ISAC) frameworks enable autonomous systems to jointly perform radar sensing and wireless communication using common spectral and hardware resources. Prior art on ISAC-enabled UAV for SAR focused on monostatic configurations for two-dimensional target imaging. In this work, we propose a bistatic UAV tomographic SAR framework in which the IEEE~802.11ad waveform, RF hardware, and spectral resources are jointly utilized for communication and radar sensing for three-dimensional (3D) localization of complex targets. Specifically, we demonstrate how communication packets transmitted from a master ISAC transceiver UAV to a passive receiver UAV are exploited for timing and frequency synchronization, motion compensation, and 3D localization of targets, without requiring auxiliary infrastructure on the passive receiver for these tasks. We evaluate the proposed framework for localizing automotive targets over elevated terrain, with Monte Carlo simulations modeling synchronization and platform motion errors. The results demonstrate improved localization accuracy compared with conventional InSAR-based localization. The interplay between radar and communication performances are further evaluated using diverse modulation schemes.",
+    "published_date": "2026-11-09",
+    "updated_date": "2026-11-09",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.11956v1",
+    "comment": ""
+  },
+  {
+    "arxiv_id": "2611.07803",
+    "title": "Reliable Bistatic Ranging With Unreliable Communication Payloads",
+    "authors": [
+      "Fangping Yu",
+      "Fan Liu",
+      "Yifeng Xiong",
+      "Jie Yang",
+      "Lei Xie",
+      "Shi Jin"
+    ],
+    "abstract": "This paper addresses a key challenge in bistatic integrated sensing and communications (ISAC): \\textit{How to achieve reliable ranging using communication data signals that cannot be reliably recovered?} In modern communication systems, data payloads typically occupy far more time-frequency resources than pilots, offering substantially more observations to improve sensing accuracy. Exploiting them requires recovering the transmitted symbols to form sensing references. However, propagation and reflection losses can severely weaken target echoes. The sensing receiver may therefore be unable to recover data transmitted at a high rate selected for communication users. We first show that, at low signal-to-noise ratios (SNRs), using hard symbol decisions as sensing references can introduce a persistent bias in the estimated channel impulse response (CIR). This bias produces an error floor and spurious peaks in the power delay profile (PDP) that persist even after coherent accumulation over a large number of observations. To address this limitation, we develop a pilot-initialized expectation-maximization (EM) estimator that iteratively refines the CIR using posterior symbol moments. Under local regularity conditions and successful initialization, we establish that the EM method converges to the local maximum-likelihood (ML) solution for a sufficiently large number of OFDM data symbols. The converged estimator is asymptotically unbiased, where the CIR estimation mean-square error (MSE) at each delay bin decays as $O(1/M)$ by accumulating $M$ data symbols. Thus, estimation error can vanish through sufficient accumulation even while symbol recovery remains highly unreliable. Numerical results validate the proposed method, demonstrating substantially higher target detection probabilities than pilot-only and hard-decision-based bistatic ranging under the same low-SNR conditions.",
+    "published_date": "2026-11-05",
+    "updated_date": "2026-11-05",
+    "primary_category": "eess.SP",
+    "categories": [
+      "eess.SP"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.07803v1",
+    "comment": "13 pages, 7 figures, submitted to IEEE for possible publication"
   },
   {
     "arxiv_id": "2611.06805",
@@ -6721,43 +6770,22 @@
     "comment": "16 pages, 5 figures, and 7 tables. Published in IEEE IOTJ"
   },
   {
-    "arxiv_id": "2610.11987",
-    "title": "Joint Pinching-Antenna Position and Power Optimization for Dual-Waveguide ISAC Systems",
+    "arxiv_id": "2611.19178",
+    "title": "Joint Movable Antenna Positioning and Precoding for ISAC via a Two-Timescale Model-Based GNN",
     "authors": [
-      "Saeid Pakravan",
-      "Imene Trigui",
-      "Wessam Ajib",
-      "Wei-Ping Zhu"
+      "Alireza Fadakar",
+      "Yuchen Zhang",
+      "Andreas F. Molisch"
     ],
-    "abstract": "Pinching-antenna (PA) systems provide spatial reconfigurability for integrated sensing and communication (ISAC) through controllable radiation locations along dielectric waveguides. This paper investigates a dual-waveguide PA-assisted ISAC system in which the communication user also serves as the sensing target, coupling the communication and sensing links through a common user/target geometry. Spatially separated transmit and receive waveguides provide separate spatial control over the forward and return sensing paths. We jointly optimize the transmit and receive PA positions and transmit power to maximize the aggregate communication rate subject to minimum sensing-SNR and two-dimensional localization Cramer-Rao bound (CRB) requirements, along with power, energy, and deployment constraints. To solve the resulting non-convex problem, we develop an alternating optimization algorithm that combines a bounded water-filling power update with a proximal first-order joint PA-position update. Numerical results show that the proposed design achieves higher communication rates than the considered benchmarks, with more pronounced gains under stringent localization requirements.",
-    "published_date": "2026-10-08",
-    "updated_date": "2026-10-08",
+    "abstract": "Movable antennas (MAs) allow an integrated sensing and communication (ISAC) base station (BS) to reshape multiuser channels and angular sensitivity. For monostatic multiuser communication and multi-target elevation and azimuth estimation, we minimize the expected target-averaged angular Bayesian Cramér-Rao bound (BCRB) subject to per-user block-level and long-term rate requirements. To avoid repeated online optimization, we propose a two-timescale model-based graph neural network (TT-MBGNN) over antennas, users, and targets. The slow policy selects positions from long-term statistics to reduce movement overhead, while the fast policy learns complex corrections to a regularized zero-forcing (RZF) reference using post-movement channels and target-angle priors. We jointly train both policies through a differentiable model of rates and BCRB, without optimization-generated labels. Across tested rate requirements, the network yields lower sensing bounds than variants using a fixed array, RZF, or both, with any-user fast-rate violations in 0.31-2.63% of test blocks. Frozen policies provide competitive sensing bounds for unseen user and target counts, and ten fine-tuning epochs improve communication reliability at higher user counts. Across tested network sizes, our framework achieves up to 3 dB lower BCRB than an idealized alternating-optimization benchmark that uses known target reflection coefficients. The network computes precoders approximately 50-fold faster in matched batch-one tests.",
+    "published_date": "2026-11-14",
+    "updated_date": "2026-11-14",
     "primary_category": "eess.SP",
     "categories": [
       "eess.SP"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2610.11987v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2610.11434",
-    "title": "An Embodied Multiagent Framework Based on Token Communications for Cooperative ISAC",
-    "authors": [
-      "Jiahe Guo",
-      "Jun Du",
-      "Chunxiao Jiang",
-      "Jintao Wang"
-    ],
-    "abstract": "The emerging low-altitude economy demands unmanned aerial vehicle (UAV)-enabled integrated sensing and communication (ISAC) for reliable connectivity and environmental awareness. In particular, embodied UAV agents offer a promising means of supporting autonomous operations through a closed loop linking perception, decision-making, and physical actions. However, each UAV has access only to local observations, and effective cooperation requires exchanging local states and intentions. Directly sharing such information can incur substantial signaling overhead and hinder timely coordination in dynamic environments. To deal with this problem, this paper investigates a cooperative ISAC network of embodied UAV agents and formulates a joint token communications (TokCom) and physical control problem to minimize total propulsion energy subject to communication and sensing rate requirements. Then, we propose a state--intent TokCom (SI-TokCom) framework driven by multi-agent embodied policy learning. Specifically, separate pretrained codebooks enable compact exchanges of local states and intentions, while UAV agents jointly learn to select and compose tokens and determine physical actions based on local observations and received tokens. Simulation results show that SI-TokCom achieves 98.9\\% and 99.1\\% of the centralized baseline's communication and sensing rates, respectively. Compared with the local baseline, it improves the corresponding rates by 5.0\\% and 43.6\\%, respectively, with essentially unchanged propulsion energy. These results highlight the potential of TokCom for communication-efficient cooperation among embodied UAV agents in ISAC systems.",
-    "published_date": "2026-10-08",
-    "updated_date": "2026-10-08",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP",
-      "cs.MA"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2610.11434v1",
-    "comment": "Submitted to TWC"
+    "pdf_url": "https://arxiv.org/pdf/2611.19178v1",
+    "comment": "13 pages, 5 figures. Submitted to IEEE for possible publication"
   },
   {
     "arxiv_id": "2611.07277",
@@ -7224,47 +7252,6 @@
     ],
     "pdf_url": "https://arxiv.org/pdf/2604.08306v1",
     "comment": "4 pages, 6 figures"
-  },
-  {
-    "arxiv_id": "2604.06697",
-    "title": "Heterogeneous Mixture-of-Experts for Energy-Efficient Multimodal ISAC in Highly Mobile Networks",
-    "authors": [
-      "Wenqi Fan",
-      "Ning Wei",
-      "Rongyan Xi",
-      "Ahmad Bazzi",
-      "Yue Xiu",
-      "Chadi Assi",
-      "Jing Dong",
-      "Jing Jin"
-    ],
-    "abstract": "The integration of multimodal sensing and millimeter-wave (mmWave) communications is a key enabler for highly mobile vehicle-to-infrastructure (V2I) networks. However, continuous high-resolution visual sensing incurs prohibitive computational energy, while delayed sensing information worsens beam misalignment. In this paper, we establish a physics-aware multimodel integrated sensing and communication (M-ISAC) framework that quantifies the mathematical trade-off between sensing energy and communication reliability using the semantic age of information (AoI). To address the coupled challenges of temporal AoI evolution and instantaneous non-convex constant modulus constraints, we propose a novel reinforcement learning approach empowered by a heterogeneous mixture-of-experts (RL-H-MoE) architecture. By strictly decoupling the temporal scheduling and spatial phase mapping, the RL-H-MoE avoids prevalent gradient conflicts in multi-task learning. Extensive simulations demonstrate that the proposed architecture achieves an optimal event-triggered sensing policy, significantly minimizing the long-term system cost while guaranteeing ultra-low sensing errors and reliable physical-layer link connectivity.",
-    "published_date": "2026-04-08",
-    "updated_date": "2026-04-08",
-    "primary_category": "eess.SP",
-    "categories": [
-      "eess.SP"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2604.06697v1",
-    "comment": ""
-  },
-  {
-    "arxiv_id": "2604.02370",
-    "title": "A Survey on AI for 6G: Challenges and Opportunities",
-    "authors": [
-      "Constantina Chatzieleftheriou",
-      "Eirini Liotou"
-    ],
-    "abstract": "As wireless communication evolves, each generation of networks brings new technologies that change how we connect and interact. Artificial Intelligence (AI) is becoming crucial in shaping the future of sixth-generation (6G) networks. By combining AI and Machine Learning (ML), 6G aims to offer high data rates, low latency, and extensive connectivity for applications including smart cities, autonomous systems, holographic telepresence, and the tactile internet. This paper provides a detailed overview of the role of AI in supporting 6G networks. It focuses on key technologies like deep learning, reinforcement learning, federated learning, and explainable AI. It also looks at how AI integrates with essential network functions and discusses challenges related to scalability, security, and energy efficiency, along with new solutions. Additionally, this work highlights perspectives that connect AI-driven analytics to 6G service domains like Ultra-Reliable Low-Latency Communication (URLLC), Enhanced Mobile Broadband (eMBB), Massive Machine-Type Communication (mMTC), and Integrated Sensing and Communication (ISAC). It addresses concerns about standardization, ethics, and sustainability. By summarizing recent research trends and identifying future directions, this survey offers a valuable reference for researchers and practitioners at the intersection of AI and next-generation wireless communication.",
-    "published_date": "2026-03-30",
-    "updated_date": "2026-03-30",
-    "primary_category": "cs.NI",
-    "categories": [
-      "cs.NI",
-      "cs.AI"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2604.02370v1",
-    "comment": "34 pages, 3 figures, 6 tables. IEEE Open Journal of the Communications Society (2026)"
   },
   {
     "arxiv_id": "2610.41382",
@@ -8363,40 +8350,21 @@
   },
   {
     "arxiv_id": "2512.22620",
-    "title": "Optimal Beamforming Design for Multi-user MIMO Near-Field ISAC Systems with Movable Antennas",
+    "title": "Beamforming Design for Multi-user MIMO Near-Field ISAC Systems with Movable Antennas",
     "authors": [
       "Nemanja Stefan Perović",
       "Keshav Singh",
       "Chih-Peng Li",
-      "Octavia A. Dobre",
       "Mark F. Flanagan"
     ],
     "abstract": "Integrated sensing and communication (ISAC) has been recognized as one of the key technologies capable of simultaneously improving communication and sensing services in future wireless networks. Moreover, the introduction of recently developed movable antennas (MAs) has the potential to further increase the performance gains of ISAC systems. Although the gains of MA-enabled ISAC systems are relatively well studied in the far field, they remain almost unexplored in near-field scenarios. Motivated by this, in this paper we maximize the weighted sum rate (WSR) for communication users while maintaining a minimum sensing requirement in an MA-enabled near-field ISAC system. To achieve this goal, we propose algorithms that optimize the communication precoding matrices, the sensing transmit beamformer, the sensing receive combiner, the positions of the users' MAs and the positions of the base station (BS) transmit MAs in an alternating manner for the considered ISAC system, for the cases where linear procoding and zero-forcing (ZF) precoding are employed at the BS. Simulation results show that using MAs in near-field ISAC systems provides a substantial performance advantage compared to near-field ISAC systems equipped with fixed antennas only. We show that the scheme with linear precoding achieves larger WSR for unequal users' weight rates, while the scheme with ZF precoding maintains an approximately constant WSR for all users' weight rates. Additionally, we demonstrate that the WSRs of the proposed schemes are highly dependent on the inter-antenna interference between different user's MAs, and that the sensing performance is significantly more affected by the minimum sensing signal-to-interference-plus-noise ratio (SINR) threshold compared to the communication performance.",
     "published_date": "2025-12-27",
-    "updated_date": "2025-12-27",
+    "updated_date": "2026-11-29",
     "primary_category": "cs.IT",
     "categories": [
       "cs.IT"
     ],
-    "pdf_url": "https://arxiv.org/pdf/2512.22620v1",
-    "comment": "13 pages, 6 figures"
-  },
-  {
-    "arxiv_id": "2512.00770",
-    "title": "Rate-Splitting Multiple Access for Secure Near-Field Integrated Sensing and Communication",
-    "authors": [
-      "Jiasi Zhou",
-      "Chintha Tellambura",
-      "Geoffrey Ye Li"
-    ],
-    "abstract": "Near-field integrated sensing and communication (ISAC) leverages distance-dependent channel variations for joint distance and angle estimation. However, full-digital architectures have prohibitive hardware costs, making hybrid analog-digital (HAD) designs the primary alternative. Nevertheless, such architectures compromise beamfocusing precision and lead to energy leakage, which exacerbates inter-user interference and increases eavesdropping risks. To address these challenges, this paper proposes a rate-splitting multiple access (RSMA)-enhanced secure transmit scheme for near-field ISAC. For the first time, it exploits the common stream in RSMA to concurrently (i) flexibly manage interference, (ii) act as artificial noise to suppress eavesdropping, and (iii) serve as sensing sequences. The objective is to maximize the minimum secrecy rate while satisfying the angle and distance Cramer-Rao Bound (CRB) constraints. This results in a hard, non-convex optimization problem, and we employ block coordinate descent to decompose it into three sub-problems with lower computational complexity. In the first stage of optimizing fully digital beamfocusers, we develop an iterative solution using weighted minimum mean-squared error (WMMSE), quadratic transform, and Taylor expansion methods, thus avoiding conventional semidefinite relaxation. In the second and third stages, the analog and digital beamfocusers are optimized in closed form. Simulation results show that the proposed scheme (1) achieves near full-digital beamfocusing performance with a 16-fold reduction in RF chains, (2) provides superior secrecy performance compared to conventional beamfocusing-only and far-field security schemes, and (3) enables high-accuracy sensing with negligible loss in secrecy performance.",
-    "published_date": "2025-11-30",
-    "updated_date": "2025-12-04",
-    "primary_category": "cs.IT",
-    "categories": [
-      "cs.IT"
-    ],
-    "pdf_url": "https://arxiv.org/pdf/2512.00770v2",
-    "comment": "13 pages and 6 figures"
+    "pdf_url": "https://arxiv.org/pdf/2512.22620v2",
+    "comment": "16 pages, 7 figures"
   }
 ]
